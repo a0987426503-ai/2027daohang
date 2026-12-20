@@ -94,11 +94,12 @@ const faqSchema = buildFaqJsonLd(homeFaqs);
       <a href="/nodes/">查看全部 {brands.length} 家名录 →</a>
     </div>
     <div class="dh-disclosure-bar">
-      说明：以下按本站统一持久化展示顺序呈现，前三位与第七至九位保持固定顺位，其余区间一次随机后锁定，<strong>不代表晚高峰独立测速结果</strong>。全部卡片采用相同字段与样式；标注“前往注册”的入口含推广链接，通过链接注册可能为本站带来佣金。
+      说明：以下按本站统一持久化展示顺序呈现，前三位与第七至九位保持固定顺位，其余区间一次随机后锁定，<strong>不代表晚高峰独立测速结果</strong>。支持公开优惠码的品牌主展示价按 <strong>8 折参考口径</strong> 计算；年付套餐优先显示<strong>优惠后月均折算价</strong>（按年支付，非月付），实际适用范围与折后实付以官方结算页为准。标注“前往注册”的入口含推广链接，通过链接注册可能为本站带来佣金。
     </div>
     <ol class="dh-grid-3" style="list-style:none;margin:0;padding:0;">
       {previewBrands.map((b) => {
         const eq = getLowestMonthlyEquivalent(b);
+        const p = eq.pricing;
         return (
           <li class="dh-folio">
             <div class="dh-folio-top">
@@ -106,7 +107,22 @@ const faqSchema = buildFaqJsonLd(homeFaqs);
               <span class="dh-rank-num">#{b.rank}</span>
             </div>
             <p class="dh-folio-meta">{b.lineType} · {b.protocols.join(' / ')}</p>
-            <p class="dh-folio-price">{eq.label} 起<span style="font-weight:400;font-size:0.84rem;color:var(--dh-ink-muted);">（共 {b.tiers.length} 档参考）</span></p>
+            <div class="dh-price-box">
+              <div class="dh-price-row">
+                <span class="dh-price-main">{p.primaryValue}</span>
+                <span class="dh-price-unit">{p.primaryUnit} 起</span>
+                {p.hasPromo ? (
+                  <span class="dh-price-badge">8折参考</span>
+                ) : (
+                  <span class="dh-price-badge dh-price-badge-neutral">原价</span>
+                )}
+              </div>
+              <div class="dh-price-row">
+                {p.hasPromo && <span class="dh-price-orig">{p.origLabel}</span>}
+                {p.payableLabel && <span class="dh-price-sub">{p.payableLabel}</span>}
+              </div>
+              <p class="dh-price-sub" style="margin:0;">{p.cycleNote} · <span class="dh-nowrap">共 {b.tiers.length} 档参考</span></p>
+            </div>
             <p class="dh-folio-meta">{b.promoCode ? `公开优惠码：${b.promoCode}` : '暂无公开优惠码'}</p>
             <div class="dh-folio-foot">
               <a class="dh-chip-link" href={`/nodes/${b.slug}/`}>查看档案</a>

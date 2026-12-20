@@ -51,6 +51,8 @@ const breadcrumbSchema = {
 };
 
 const faqSchema = buildFaqJsonLd(article.faqs);
+const articleTextBlob = `${article.directAnswer} ${JSON.stringify(article.sections)} ${JSON.stringify(article.faqs)}`;
+const mentionsPricing = /¥|\d+\s*元|优惠码|年付|月付|套餐/.test(articleTextBlob);
 ---
 
 <AtlasLayout
@@ -81,6 +83,12 @@ const faqSchema = buildFaqJsonLd(article.faqs);
       <h2>核心结论</h2>
       <p>{article.directAnswer}</p>
     </section>
+
+    {mentionsPricing && (
+      <div class="dh-disclosure-bar">
+        价格口径提示：本文及文末问答中出现的套餐金额为 2026-12 归档原价参考（未叠加优惠码）。查看 14 家支持公开优惠码品牌的 <strong>8 折参考价</strong> 与 <strong>年付月均折算价</strong>，请前往 <a href="/nodes/">节点名录</a> 或 <a href="/compare/">费率对比</a>。
+      </div>
+    )}
 
     <div class="dh-article-body dh-prose">
       {article.sections.map((sec) => (

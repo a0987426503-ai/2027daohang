@@ -233,7 +233,7 @@ for (const file of htmlFiles) {
     if (html.includes(oa)) oldAffHits.push(`${rel}:${oa}`);
   }
   if (/href="[^"]*\/go\//i.test(html)) goHits.push(rel);
-  if (/15\s*元(?:套餐|档|入门)|¥15\b/i.test(visible)) ban15Hits.push(rel);
+  if (/15\s*元(?:套餐|档|入门)|¥15(?![\d.])/i.test(visible)) ban15Hits.push(rel);
 
   // Sensitive scan (absolute paths/internal dirs anywhere; loopback hosts inside real attributes/URLs)
   for (const pat of sensitivePatterns) {

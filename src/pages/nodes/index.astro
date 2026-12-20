@@ -37,7 +37,7 @@ const listSchema = {
   </div>
 
   <div class="dh-disclosure-bar">
-    <strong>顺序与推广披露：</strong>名录采用本站统一持久化顺序（第 1–3 名及第 7–9 名为固定顺位，第 4–6 名及第 10–20 名在各自区间一次随机后锁定），<strong>并非客观测速排名</strong>。以下价格源自 2026-12 归档参考口径，实际以结算页为准；“前往注册”含推广链接，通过链接注册可能为本站带来佣金。
+    <strong>顺序与价格披露：</strong>名录采用本站统一持久化顺序（第 1–3 名及第 7–9 名为固定顺位，第 4–6 名及第 10–20 名在各自区间一次随机后锁定），<strong>并非客观测速排名</strong>。14 家含公开优惠码的品牌主展示价按 <strong>8 折参考口径</strong> 估算，6 家暂无公开优惠码品牌保留归档原价；年付套餐优先显示<strong>月均折算价</strong>（按年支付，非月付），实际适用范围与实付金额以官方结算页为准。“前往注册”含推广链接，通过链接注册可能为本站带来佣金。
   </div>
 
   <div class="dh-filter-bar" aria-label="筛选名录">
@@ -64,6 +64,7 @@ const listSchema = {
   <div class="dh-grid-nodes" id="node-grid">
     {brands.map((b) => {
       const eq = getLowestMonthlyEquivalent(b);
+      const p = eq.pricing;
       const cycles = [...new Set(b.tiers.map((t) => t.cycle))].join(',');
       return (
         <article
@@ -78,7 +79,22 @@ const listSchema = {
             <span class="dh-rank-num">#{b.rank}</span>
           </div>
           <p class="dh-folio-meta">{b.lineType} · {b.protocols.join(' / ')} · {ruleLabel(b.rankRule)}</p>
-          <p class="dh-folio-price">{eq.label} 起<span style="font-weight:400;font-size:0.84rem;color:var(--dh-ink-muted);">（{b.tiers.length} 档）</span></p>
+          <div class="dh-price-box">
+            <div class="dh-price-row">
+              <span class="dh-price-main">{p.primaryValue}</span>
+              <span class="dh-price-unit">{p.primaryUnit} 起</span>
+              {p.hasPromo ? (
+                <span class="dh-price-badge">8折参考</span>
+              ) : (
+                <span class="dh-price-badge dh-price-badge-neutral">原价</span>
+              )}
+            </div>
+            <div class="dh-price-row">
+              {p.hasPromo && <span class="dh-price-orig">{p.origLabel}</span>}
+              {p.payableLabel && <span class="dh-price-sub">{p.payableLabel}</span>}
+            </div>
+            <p class="dh-price-sub" style="margin:0;">{p.cycleNote} · <span class="dh-nowrap">共 {b.tiers.length} 档参考</span></p>
+          </div>
           <p class="dh-folio-meta">{b.promoCode ? `公开优惠码：${b.promoCode}` : '暂无公开优惠码'}</p>
           <p class="dh-folio-meta" style="font-size:0.86rem;">{b.summary}</p>
           <div class="dh-folio-foot">

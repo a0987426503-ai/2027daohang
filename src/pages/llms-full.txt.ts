@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { SITE, brands, getAllUniqueFaqs } from '../lib/site';
-import { getCycleLabel } from '../data/schema';
+import { getCycleLabel, getTierPricing, formatCny } from '../data/schema';
 
 export const GET: APIRoute = () => {
   const lines = [
@@ -20,7 +20,11 @@ export const GET: APIRoute = () => {
     lines.push(`- Affiliate URL: ${b.affiliateUrl}`);
     lines.push(`- Promo Code: ${b.promoCode ?? 'none'}`);
     for (const t of b.tiers) {
-      lines.push(`  - ${t.name} | ${getCycleLabel(t.cycle)} | ¥${t.priceCny} | ${t.trafficGb}GB | ${t.resetRule}`);
+      const p = getTierPricing(t, b.promoCode);
+      const promoNote = p.hasPromo
+        ? `8折实付 ¥${formatCny(p.finalPrice)}${p.isMonthlyEquiv ? ` (月均 ¥${formatCny(p.monthlyEquivFinal)}/月, 非月付)` : ''}`
+        : `无公开优惠码${p.isMonthlyEquiv ? ` (月均 ¥${formatCny(p.monthlyEquivFinal)}/月, 非月付)` : ''}`;
+      lines.push(`  - ${t.name} | ${getCycleLabel(t.cycle)} | 原价 ¥${formatCny(t.priceCny)} | ${promoNote} | ${t.trafficGb}GB | ${t.resetRule}`);
     }
     lines.push('');
   }

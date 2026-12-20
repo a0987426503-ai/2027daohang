@@ -1,16 +1,35 @@
 (() => {
+  const fmtCny = (n) => {
+    const r = Math.round(n * 100) / 100;
+    if (Number.isInteger(r)) return String(r);
+    const s = r.toFixed(2);
+    return s.endsWith('0') ? s.slice(0, -1) : s;
+  };
+
   const pEl = document.getElementById('calc-price');
   const gEl = document.getElementById('calc-gb');
   const cEl = document.getElementById('calc-cycle');
+  const dEl = document.getElementById('calc-discount');
+  const payEl = document.getElementById('calc-payable');
   const out = document.getElementById('calc-out');
   if (pEl && gEl && cEl && out) {
     const calc = () => {
-      const price = Math.max(0.01, Number(pEl.value) || 0);
+      const rawPrice = Math.max(0.01, Number(pEl.value) || 0);
       const gb = Math.max(0.01, Number(gEl.value) || 0);
       const mult = Number(cEl.value) || 1;
-      out.textContent = `¥${(price / (gb * mult)).toFixed(3)} / GB`;
+      const rate = dEl ? (Number(dEl.value) || 1) : 1;
+      const finalPrice = Math.round(rawPrice * rate * 100) / 100;
+      if (payEl) {
+        payEl.textContent = mult === 12
+          ? `¥${fmtCny(finalPrice)}（折合 ¥${fmtCny(finalPrice / 12)}/月）`
+          : `¥${fmtCny(finalPrice)}`;
+      }
+      out.textContent = `¥${(finalPrice / (gb * mult)).toFixed(3)} / GB`;
     };
-    [pEl, gEl, cEl].forEach((el) => el.addEventListener('input', calc));
+    [pEl, gEl, cEl, dEl].filter(Boolean).forEach((el) => {
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
     calc();
   }
 
@@ -29,6 +48,7 @@
     const sortMode = srt.value;
     rows.sort((a, b) => {
       if (sortMode === 'price-asc') return Number(a.dataset.price) - Number(b.dataset.price);
+      if (sortMode === 'payable-asc') return Number(a.dataset.payable) - Number(b.dataset.payable);
       if (sortMode === 'pergb-asc') return Number(a.dataset.pergb) - Number(b.dataset.pergb);
       return Number(a.dataset.rank) - Number(b.dataset.rank);
     });

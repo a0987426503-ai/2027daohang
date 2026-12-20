@@ -107,6 +107,7 @@ select:focus-visible {
 }
 
 .dh-header-inner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -246,9 +247,14 @@ select:focus-visible {
   font-weight: 700;
 }
 
-@media (min-width: 860px) {
+@media (min-width: 980px) {
   .dh-nav-desktop {
     display: flex;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
   }
   .dh-mnav {
     display: none;
@@ -1040,4 +1046,114 @@ select:focus-visible {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
+}
+
+/* Unified Discount & Monthly-Equivalent Pricing Hierarchy */
+.dh-price-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.72rem;
+  background: var(--dh-sheet);
+  border: 1px solid var(--dh-rule);
+  border-radius: 4px;
+}
+
+.dh-price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.45rem;
+}
+
+.dh-price-main {
+  font-family: var(--dh-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.38rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--dh-plum);
+  white-space: nowrap;
+}
+
+.dh-price-unit {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--dh-ink);
+  white-space: nowrap;
+}
+
+.dh-price-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.08rem 0.42rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--dh-plum-dark);
+  background: var(--dh-plum-wash);
+  border: 1px solid rgba(110, 47, 79, 0.22);
+  white-space: nowrap;
+}
+
+.dh-price-badge-neutral {
+  color: var(--dh-ink-muted);
+  background: var(--dh-card);
+  border-color: var(--dh-rule-strong);
+}
+
+.dh-price-orig {
+  font-family: var(--dh-font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8rem;
+  color: var(--dh-ink-muted);
+  text-decoration: line-through;
+  white-space: nowrap;
+}
+
+.dh-price-sub {
+  font-size: 0.8rem;
+  line-height: 1.42;
+  color: var(--dh-ink-muted);
+  overflow-wrap: anywhere;
+}
+
+.dh-price-sub strong {
+  color: var(--dh-ink);
+  font-weight: 600;
+}
+
+.dh-price-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.14rem;
+  min-width: 162px;
+}
+
+.dh-price-cell .dh-price-main {
+  font-size: 1.12rem;
+}
+
+.dh-price-cell-sub {
+  font-size: 0.78rem;
+  line-height: 1.38;
+  color: var(--dh-ink-muted);
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.dh-ledger-price-note {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: var(--dh-ink-muted);
+}
+
+@media (max-width: 390px) {
+  .dh-price-main {
+    font-size: 1.24rem;
+  }
+  .dh-price-box {
+    padding: 0.52rem 0.62rem;
+  }
 }

@@ -2,7 +2,7 @@
 import AtlasLayout from '../../layouts/AtlasLayout.astro';
 import FaqAccordion from '../../components/FaqAccordion.astro';
 import { SITE, brands, getBrandFaqs, buildFaqJsonLd } from '../../lib/site';
-import { computePricePerGb, getCycleLabel } from '../../data/schema';
+import { getCycleLabel, getLowestMonthlyEquivalent, getTierPricing, formatCny } from '../../data/schema';
 
 export function getStaticPaths() {
   return brands.map((brand) => ({
@@ -25,12 +25,15 @@ const breadcrumbSchema = {
   ]
 };
 
-const minTier = [...brand.tiers].sort((a, b) => a.priceCny - b.priceCny)[0];
+const minEq = getLowestMonthlyEquivalent(brand);
+const descPriceNote = minEq.pricing.hasPromo
+  ? `${minEq.label} 起（8折参考，${minEq.pricing.origLabel}，优惠码 ${brand.promoCode}）`
+  : `${minEq.label} 起（${minEq.pricing.origLabel}）`;
 ---
 
 <AtlasLayout
   title={`${brand.name}档案与参考套餐（第 ${brand.rank} 名） | 2027 节点导航站`}
-  description={`整理${brand.name} ${brand.tiers.length} 档归档参考套餐（¥${minTier.priceCny} 起）、协议说明、公开优惠码与十条常见问答。`}
+  description={`整理${brand.name} ${brand.tiers.length} 档归档参考套餐（${descPriceNote}）、协议说明、公开优惠码与十条常见问答。`}
   canonicalPath={`/nodes/${brand.slug}/`}
   jsonLd={[breadcrumbSchema, faqSchema]}
 >
@@ -47,7 +50,7 @@ const minTier = [...brand.tiers].sort((a, b) => a.priceCny - b.priceCny)[0];
   </div>
 
   <div class="dh-disclosure-bar">
-    含推广链接，通过下方“访问注册页面”完成注册可能为本站带来佣金。展示顺序依据本站统一持久化规则，<strong>不代表独立晚高峰测速名次</strong>；套餐价格源自 2026-12 归档参考口径，请以官方结账页实时显示为准。
+    含推广链接，通过下方“访问注册页面”完成注册可能为本站带来佣金。展示顺序依据本站统一持久化规则，<strong>不代表独立晚高峰测速名次</strong>；{brand.promoCode ? `本页主展示价按公开优惠码 ${brand.promoCode} 的 8 折参考口径计算，年付套餐优先显示月均折算价（按年支付，非月付），实际适用范围、首购限制及折后实付以官方结账页实时显示为准。` : '该品牌暂无公开优惠码，本页保留 2026-12 归档原价（年付套餐优先显示月均折算价，按年支付，非月付），实际请以官方结账页实时显示为准。'}
   </div>
 
   <section class="dh-section" aria-labelledby="sec-meta">
@@ -113,26 +116,56 @@ const minTier = [...brand.tiers].sort((a, b) => a.priceCny - b.priceCny)[0];
           <tr>
             <th>套餐名称</th>
             <th>周期类型</th>
-            <th>参考价格</th>
+            <th>{brand.promoCode ? '优惠后主展示' : '月均 / 参考主价'}</th>
+            <th>原始归档价</th>
             <th>流量配额</th>
             <th>折算单 GB</th>
-            <th>重置与规则说明</th>
+            <th>重置与优惠说明</th>
           </tr>
         </thead>
         <tbody>
-          {brand.tiers.map((t) => (
-            <tr>
-              <td><strong>{t.name}</strong></td>
-              <td>{getCycleLabel(t.cycle)}</td>
-              <td class="dh-mono">¥{t.priceCny}</td>
-              <td class="dh-mono">{t.trafficGb} GB{t.cycle === 'annual' ? '/月' : ''}</td>
-              <td class="dh-mono">¥{computePricePerGb(t).toFixed(3)}/GB</td>
-              <td>{t.resetRule}</td>
-            </tr>
-          ))}
+          {brand.tiers.map((t) => {
+            const p = getTierPricing(t, brand.promoCode);
+            return (
+              <tr>
+                <td class="dh-nowrap"><strong>{t.name}</strong></td>
+                <td class="dh-nowrap">{getCycleLabel(t.cycle)}</td>
+                <td>
+                  <div class="dh-price-cell">
+                    <span class="dh-price-row">
+                      <span class="dh-price-main">{p.primaryValue}</span>
+                      <span class="dh-price-unit">{p.primaryUnit}</span>
+                      {p.hasPromo && <span class="dh-price-badge">8折</span>}
+                    </span>
+                    {p.isMonthlyEquiv && p.payableLabel && (
+                      <span class="dh-price-cell-sub">{p.payableLabel}</span>
+                    )}
+                    <span class="dh-price-cell-sub">{p.cycleNote}</span>
+                  </div>
+                </td>
+                <td class="dh-mono dh-nowrap">
+                  {p.hasPromo ? (
+                    <span class="dh-price-orig">¥{formatCny(p.origPrice)}{t.cycle === 'annual' || t.cycle === 'custom' ? '/年' : t.cycle === 'monthly' ? '/月' : ''}</span>
+                  ) : (
+                    <span>¥{formatCny(p.origPrice)}{t.cycle === 'annual' || t.cycle === 'custom' ? '/年' : t.cycle === 'monthly' ? '/月' : ''}</span>
+                  )}
+                </td>
+                <td class="dh-mono dh-nowrap">{t.trafficGb} GB{t.cycle === 'annual' ? '/月' : t.cycle === 'custom' ? '/年总量' : ''}</td>
+                <td class="dh-mono dh-nowrap">
+                  <div><strong>¥{p.finalPerGb.toFixed(3)}/GB</strong></div>
+                  {p.hasPromo && <div class="dh-price-cell-sub">原 ¥{p.origPerGb.toFixed(3)}</div>}
+                </td>
+                <td>
+                  <div>{t.resetRule}</div>
+                  <div class="dh-price-cell-sub">{p.hasPromo ? `优惠码：${brand.promoCode}（8折参考，以结账页为准）` : '暂无公开优惠码'}</div>
+                </td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>
+    <p class="dh-ledger-price-note">说明：年付套餐主数字为按年折后总价 ÷ 12 的月均折算值，非真正月付；全年共用总量池不会将总流量除以 12 当作每月重置流量。下列常见问答引用历史归档原价，具体优惠后金额以上表为准。</p>
   </section>
 
   <section class="dh-section dh-grid-2" aria-label="适用人群与注意事项">

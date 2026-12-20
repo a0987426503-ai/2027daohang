@@ -1,28 +1,30 @@
 ---
 import AtlasLayout from '../layouts/AtlasLayout.astro';
 import { brands, totalReferenceTiers } from '../lib/site';
-import { computePricePerGb, getCycleLabel } from '../data/schema';
+import { getCycleLabel, getTierPricing, formatCny } from '../data/schema';
 
 const allTiers = brands.flatMap((b) =>
-  b.tiers.map((t) => ({
-    brandName: b.name,
-    brandSlug: b.slug,
-    rank: b.rank,
-    promoCode: b.promoCode,
-    tierName: t.name,
-    cycle: t.cycle,
-    cycleLabel: getCycleLabel(t.cycle),
-    priceCny: t.priceCny,
-    trafficGb: t.trafficGb,
-    perGb: computePricePerGb(t),
-    resetRule: t.resetRule
-  }))
+  b.tiers.map((t) => {
+    const p = getTierPricing(t, b.promoCode);
+    return {
+      brandName: b.name,
+      brandSlug: b.slug,
+      rank: b.rank,
+      promoCode: b.promoCode,
+      tierName: t.name,
+      cycle: t.cycle,
+      cycleLabel: getCycleLabel(t.cycle),
+      trafficGb: t.trafficGb,
+      resetRule: t.resetRule,
+      pricing: p
+    };
+  })
 );
 ---
 
 <AtlasLayout
   title="费率对比与单 GB 成本测算器 | 2027 节点导航站"
-  description="汇总二十家现役服务品牌共七十八档归档参考套餐，支持按计费周期筛选、排序及本地单 GB 折算测算。"
+  description="汇总二十家现役服务品牌共七十八档参考套餐，支持 8 折参考价与年付月均折算对比、周期筛选、排序及本地单 GB 成本测算。"
   canonicalPath="/compare/"
 >
   <nav class="dh-breadcrumb" aria-label="面包屑导航">
@@ -31,11 +33,11 @@ const allTiers = brands.flatMap((b) =>
 
   <div class="dh-page-head">
     <h1>费率对比</h1>
-    <p>集中对比 {brands.length} 家品牌的 {totalReferenceTiers} 档归档参考套餐，并提供本地纯前端单 GB 成本测算器。</p>
+    <p>集中对比 {brands.length} 家品牌的 {totalReferenceTiers} 档参考套餐（14 家公开优惠码品牌按 8 折参考口径折算，6 家暂无公开优惠码品牌保留归档原价），并提供本地单 GB 成本测算器。</p>
   </div>
 
   <div class="dh-disclosure-bar">
-    价格口径提示：以下金额均来自 2026-12 归档参考数据，仅作横向算账使用。年付按月重置档位以全年 12 个月总流量折算单 GB 成本；一次性不限时与全年总量包按总流量池直接相除。
+    价格口径提示：原始价格源自 2026-12 归档数据，未篡改原价。支持公开优惠码的品牌按 <strong>8 折参考口径</strong> 计算优惠后金额；年付套餐主展示为<strong>优惠后月均折算价</strong>（按年支付，非月付），且全年共用总量池不按月拆算流量。年付按月重置档位以全年 12 个月总流量折算单 GB 成本；一次性不限时与全年总量包按总流量池直接相除。实际适用范围、首购限制与实付金额以官方结算页为准。
   </div>
 
   <section class="dh-section dh-panel" id="calculator" aria-labelledby="sec-calc">
@@ -43,7 +45,7 @@ const allTiers = brands.flatMap((b) =>
     <p style="margin:0 0 0.85rem;font-size:0.86rem;color:var(--dh-ink-muted);">本地即时计算，不上传任何数据</p>
     <div class="dh-grid-4" style="align-items:end;">
       <div>
-        <label for="calc-price" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">套餐价格（元）</label>
+        <label for="calc-price" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">原始套餐价（元）</label>
         <input id="calc-price" class="dh-input" type="number" min="1" step="0.1" value="19" style="width:100%;" />
       </div>
       <div>
@@ -57,21 +59,34 @@ const allTiers = brands.flatMap((b) =>
           <option value="12">年付（按月重置 × 12）</option>
         </select>
       </div>
+      <div>
+        <label for="calc-discount" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">优惠口径</label>
+        <select id="calc-discount" class="dh-select" style="width:100%;">
+          <option value="0.8">8 折优惠参考（×0.8）</option>
+          <option value="1">原始价格（无折扣）</option>
+        </select>
+      </div>
+    </div>
+    <div class="dh-kv" style="margin-top:0.8rem;">
+      <div class="dh-kv-item" style="padding:0.55rem 0.85rem;">
+        <dt>折后实付 / 月均折算</dt>
+        <dd id="calc-payable" class="dh-mono" style="color:var(--dh-ink);font-size:1.02rem;">¥15.2</dd>
+      </div>
       <div class="dh-kv-item" style="padding:0.55rem 0.85rem;">
         <dt>折算账面单价</dt>
-        <dd id="calc-out" class="dh-mono" style="color:var(--dh-plum);font-size:1.1rem;">¥0.173 / GB</dd>
+        <dd id="calc-out" class="dh-mono" style="color:var(--dh-plum);font-size:1.1rem;">¥0.138 / GB</dd>
       </div>
     </div>
   </section>
 
   <section class="dh-section" aria-labelledby="sec-table">
     <div class="dh-section-head">
-      <h2 id="sec-table">归档参考套餐总表</h2>
+      <h2 id="sec-table">参考套餐总表（含优惠后与月均折算）</h2>
       <span id="tier-visible-count" class="dh-mono" style="font-size:0.88rem;color:var(--dh-ink-muted);">共 {allTiers.length} 档</span>
     </div>
     <div class="dh-filter-bar">
       <label for="tier-q" class="dh-sr-only">搜索品牌或套餐</label>
-      <input id="tier-q" class="dh-input" type="search" placeholder="搜索品牌名或套餐名…" />
+      <input id="tier-q" class="dh-input" type="search" placeholder="搜索品牌名、套餐名或优惠码…" />
       <label for="tier-cycle" class="dh-sr-only">周期筛选</label>
       <select id="tier-cycle" class="dh-select">
         <option value="">全部周期</option>
@@ -83,7 +98,8 @@ const allTiers = brands.flatMap((b) =>
       <label for="tier-sort" class="dh-sr-only">排序方式</label>
       <select id="tier-sort" class="dh-select">
         <option value="rank">按名录顺位</option>
-        <option value="price-asc">参考价从低到高</option>
+        <option value="price-asc">折后月均 / 主价从低到高</option>
+        <option value="payable-asc">折后实付总价从低到高</option>
         <option value="pergb-asc">折算单 GB 从低到高</option>
       </select>
     </div>
@@ -95,31 +111,62 @@ const allTiers = brands.flatMap((b) =>
             <th>品牌</th>
             <th>套餐名称</th>
             <th>周期</th>
-            <th>参考价</th>
+            <th>主展示（月均 / 优惠后）</th>
+            <th>原价</th>
             <th>流量配额</th>
             <th>折算单 GB</th>
-            <th>说明</th>
+            <th>优惠码与说明</th>
           </tr>
         </thead>
         <tbody id="tier-tbody">
-          {allTiers.map((row) => (
-            <tr
-              data-tier-row
-              data-text={`${row.brandName} ${row.tierName} ${row.resetRule}`.toLowerCase()}
-              data-cycle={row.cycle}
-              data-rank={row.rank}
-              data-price={row.priceCny}
-              data-pergb={row.perGb}
-            >
-              <td class="dh-nowrap"><a href={`/nodes/${row.brandSlug}/`}>#{row.rank} {row.brandName}</a></td>
-              <td>{row.tierName}</td>
-              <td class="dh-nowrap">{row.cycleLabel}</td>
-              <td class="dh-mono dh-nowrap">¥{row.priceCny}</td>
-              <td class="dh-mono dh-nowrap">{row.trafficGb} GB{row.cycle === 'annual' ? '/月' : ''}</td>
-              <td class="dh-mono dh-nowrap">¥{row.perGb.toFixed(3)}/GB</td>
-              <td>{row.resetRule}</td>
-            </tr>
-          ))}
+          {allTiers.map((row) => {
+            const p = row.pricing;
+            const origUnit = row.cycle === 'annual' || row.cycle === 'custom' ? '/年' : row.cycle === 'monthly' ? '/月' : '';
+            return (
+              <tr
+                data-tier-row
+                data-text={`${row.brandName} ${row.tierName} ${row.resetRule} ${row.promoCode ?? ''}`.toLowerCase()}
+                data-cycle={row.cycle}
+                data-rank={row.rank}
+                data-price={p.sortMonthlyEquiv}
+                data-payable={p.sortPayable}
+                data-pergb={p.finalPerGb}
+              >
+                <td class="dh-nowrap"><a href={`/nodes/${row.brandSlug}/`}>#{row.rank} {row.brandName}</a></td>
+                <td>{row.tierName}</td>
+                <td class="dh-nowrap">{row.cycleLabel}</td>
+                <td>
+                  <div class="dh-price-cell">
+                    <span class="dh-price-row">
+                      <span class="dh-price-main">{p.primaryValue}</span>
+                      <span class="dh-price-unit">{p.primaryUnit}</span>
+                      {p.hasPromo && <span class="dh-price-badge">8折</span>}
+                    </span>
+                    {p.isMonthlyEquiv && p.payableLabel && (
+                      <span class="dh-price-cell-sub">{p.payableLabel}</span>
+                    )}
+                    {p.isMonthlyEquiv && <span class="dh-price-cell-sub">按年支付·非月付</span>}
+                  </div>
+                </td>
+                <td class="dh-mono dh-nowrap">
+                  {p.hasPromo ? (
+                    <span class="dh-price-orig">¥{formatCny(p.origPrice)}{origUnit}</span>
+                  ) : (
+                    <span>¥{formatCny(p.origPrice)}{origUnit}</span>
+                  )}
+                </td>
+                <td class="dh-mono dh-nowrap">{row.trafficGb} GB{row.cycle === 'annual' ? '/月' : row.cycle === 'custom' ? '/年总量' : ''}</td>
+                <td class="dh-mono dh-nowrap">
+                  <div><strong>¥{p.finalPerGb.toFixed(3)}/GB</strong></div>
+                  {p.hasPromo && <div class="dh-price-cell-sub">原 ¥{p.origPerGb.toFixed(3)}</div>}
+                </td>
+                <td>
+                  <div>{row.resetRule}</div>
+                  <div class="dh-price-cell-sub">{row.promoCode ? `优惠码：${row.promoCode}` : '暂无公开优惠码'}</div>
+                </td>
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>

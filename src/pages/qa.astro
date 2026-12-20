@@ -23,6 +23,10 @@ const faqSchema = buildFaqJsonLd(allFaqs);
     <p>集中收录全站 {allFaqs.length} 条已公开问答（含站点导读 {homeFaqs.length} 条、口径说明 {hubFaqs.length} 条、二十家品牌专属问答 {brandFaqGroups.length * 10} 条{totalArticleFaqs > 0 ? `、专题文稿配套问答 ${totalArticleFaqs} 条` : ''}），点击任意问题即可展开阅读完整答案。</p>
   </div>
 
+  <div class="dh-disclosure-bar">
+    价格口径提示：部分问答引用的金额为 2026-12 归档原价（未叠加优惠码）。支持公开优惠码的 14 家品牌之 <strong>8 折折后参考价</strong> 及 <strong>年付月均折算价</strong>，请以 <a href="/nodes/">节点名录</a>、对应品牌档案与 <a href="/compare/">费率对比</a> 页面展示为准。
+  </div>
+
   <div class="dh-filter-bar" aria-label="筛选问答">
     <label for="qa-q" class="dh-sr-only">搜索问答关键词</label>
     <input id="qa-q" class="dh-input" type="search" placeholder="搜索优惠码、年付、VLESS 等" />
