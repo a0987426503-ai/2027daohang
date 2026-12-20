@@ -1,0 +1,115 @@
+{
+  "slug": "huanqiuti",
+  "name": "环球梯",
+  "rank": 1,
+  "affiliateUrl": "https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0",
+  "inviteCode": "j5VBUvw0",
+  "promoCode": "HQ66",
+  "officialUrl": null,
+  "bannedCancelledPlanNote": "原停售低价档位已永久退出，不得进入现售统计与前台页面。",
+  "lastUpdated": "2026-12-20",
+  "tierCount": 10,
+  "lowestMonthlyPriceCny": 19,
+  "tiers": [
+    {
+      "id": "hqt-student",
+      "name": "环球学生套餐",
+      "cycle": "annual",
+      "priceCny": 96,
+      "trafficGb": 60,
+      "resetRule": "年付（按月重置 60GB，全年合计 720GB，折合 ¥8.00/月）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-light",
+      "name": "环球轻享",
+      "cycle": "monthly",
+      "priceCny": 19,
+      "trafficGb": 110,
+      "resetRule": "月付（按月重置 110GB）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-travel",
+      "name": "环球畅游",
+      "cycle": "monthly",
+      "priceCny": 39,
+      "trafficGb": 280,
+      "resetRule": "月付（按月重置 280GB）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-plus",
+      "name": "环球进阶",
+      "cycle": "monthly",
+      "priceCny": 52,
+      "trafficGb": 420,
+      "resetRule": "月付（按月重置 420GB）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-pro",
+      "name": "环球尊享",
+      "cycle": "monthly",
+      "priceCny": 69,
+      "trafficGb": 600,
+      "resetRule": "月付（按月重置 600GB）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-geek",
+      "name": "环球极客",
+      "cycle": "monthly",
+      "priceCny": 128,
+      "trafficGb": 1200,
+      "resetRule": "月付（按月重置 1200GB）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-backup",
+      "name": "环球备用包",
+      "cycle": "onetime",
+      "priceCny": 39,
+      "trafficGb": 30,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-go",
+      "name": "环球随行包",
+      "cycle": "onetime",
+      "priceCny": 99,
+      "trafficGb": 80,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-flex",
+      "name": "环球灵活包",
+      "cycle": "onetime",
+      "priceCny": 299,
+      "trafficGb": 400,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    },
+    {
+      "id": "hqt-mega",
+      "name": "环球海量包",
+      "cycle": "onetime",
+      "priceCny": 688,
+      "trafficGb": 1000,
+      "resetRule": "一次性不限时（不按月清零）",
+      "status": "reference_active",
+      "sourceNote": "2026-12 归档参考口径"
+    }
+  ]
+}

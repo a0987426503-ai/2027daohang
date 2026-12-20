@@ -1,0 +1,42 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import { getAllUniqueFaqs, homeFaqs, hubFaqs, brandFaqGroups, totalArticleFaqs, buildFaqJsonLd } from '../lib/site';
+
+const allFaqs = getAllUniqueFaqs();
+const groups = ['站点导读', '口径说明', '线路与协议', '客户端指南', '故障排障', '资费与选型', '品牌档案', '风险与合规', '场景选型', '品牌对比', ...brandFaqGroups.map((g) => g.name)].filter((v, i, a) => a.indexOf(v) === i);
+const faqSchema = buildFaqJsonLd(allFaqs);
+---
+
+<AtlasLayout
+  title="疑问汇编 — 全站常见问答与品牌专属答疑 | 2027 节点导航站"
+  description={`集中汇聚站点导读、口径说明与二十家现役品牌专属问答，共 ${allFaqs.length} 条去重常见疑问，支持关键词与分组即时筛选。`}
+  canonicalPath="/qa/"
+  jsonLd={faqSchema}
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>疑问汇编</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>疑问汇编</h1>
+    <p>集中收录全站 {allFaqs.length} 条已公开问答（含站点导读 {homeFaqs.length} 条、口径说明 {hubFaqs.length} 条、二十家品牌专属问答 {brandFaqGroups.length * 10} 条{totalArticleFaqs > 0 ? `、专题文稿配套问答 ${totalArticleFaqs} 条` : ''}），点击任意问题即可展开阅读完整答案。</p>
+  </div>
+
+  <div class="dh-filter-bar" aria-label="筛选问答">
+    <label for="qa-q" class="dh-sr-only">搜索问答关键词</label>
+    <input id="qa-q" class="dh-input" type="search" placeholder="搜索优惠码、年付、VLESS 等" />
+    <label for="qa-group" class="dh-sr-only">按来源分组筛选</label>
+    <select id="qa-group" class="dh-select">
+      <option value="">全部来源（{allFaqs.length}）</option>
+      {groups.map((g) => <option value={g}>{g}</option>)}
+    </select>
+    <span id="qa-count" class="dh-mono" style="font-size:0.88rem;color:var(--dh-ink-muted);">显示 {allFaqs.length} 条</span>
+  </div>
+
+  <section class="dh-section" id="faq-site" aria-label="问答列表">
+    <FaqAccordion items={allFaqs} idPrefix="qa" />
+  </section>
+
+  <script is:inline src="/js/qa-filter.js" defer></script>
+</AtlasLayout>

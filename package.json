@@ -1,0 +1,27 @@
+{
+  "name": "2027daohang-homes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "typecheck": "tsc --noEmit",
+    "build": "astro build",
+    "search:index": "pagefind --site dist --output-subdir pagefind",
+    "build:full": "astro build && pagefind --site dist --output-subdir pagefind",
+    "qa:verify": "node scripts/qa-verify.mjs",
+    "qa:visual": "node scripts/check-template-diff.mjs",
+    "qa:all": "node scripts/run-all-qa.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "pagefind": "^1.6.0",
+    "typescript": "^5.8.3"
+  }
+}

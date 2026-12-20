@@ -1,0 +1,88 @@
+---
+import AtlasLayout from '../../layouts/AtlasLayout.astro';
+import { publishedArticles } from '../../lib/site';
+
+const categories = [...new Set(publishedArticles.map((a) => a.category))];
+---
+
+<AtlasLayout
+  title="文稿总目 — 专题文章与技术选型阅读索引 | 2027 节点导航站"
+  description="汇总本站已刊载的线路协议解析、客户端使用指引、计费周期比较与风险辨析文稿，支持按主题浏览。"
+  canonicalPath="/articles/"
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>文稿总目</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>文稿总目</h1>
+    <p>集中收录本站正式刊载的长文专题，覆盖线路概念、客户端配置、资费比较与常见选购风险。</p>
+  </div>
+
+  {publishedArticles.length > 0 ? (
+    <section class="dh-section" aria-label="已刊载文章">
+      <div class="dh-filter-bar">
+        <label for="art-q" class="dh-sr-only">搜索文稿标题或摘要</label>
+        <input id="art-q" class="dh-input" type="search" placeholder="搜索标题、关键词或摘要" />
+        <label for="art-cat" class="dh-sr-only">按分类筛选</label>
+        <select id="art-cat" class="dh-select">
+          <option value="">全部分类</option>
+          {categories.map((c) => <option value={c}>{c}</option>)}
+        </select>
+        <span id="art-count" class="dh-mono" style="font-size:0.88rem;color:var(--dh-ink-muted);">显示 {publishedArticles.length} 篇</span>
+      </div>
+      <div class="dh-grid-2">
+        {publishedArticles.map((a) => (
+          <article
+            class="dh-folio"
+            data-article-card
+            data-cat={a.category}
+            data-text={`${a.title} ${a.summary} ${a.category} ${a.tags.join(' ')}`.toLowerCase()}
+          >
+            <div class="dh-folio-top">
+              <h3><a href={`/articles/${a.slug}/`} style="text-decoration:none;color:inherit;">{a.title}</a></h3>
+              <span class="dh-faq-cat dh-nowrap">{a.category}</span>
+            </div>
+            <p class="dh-folio-meta">{a.summary}</p>
+            <div class="dh-folio-foot" style="align-items:center;justify-content:space-between;">
+              <time class="dh-folio-meta dh-mono" datetime={a.datePublished}>{a.datePublished}</time>
+              <a class="dh-chip-link" href={`/articles/${a.slug}/`}>阅读全文</a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <script is:inline src="/js/articles-filter.js" defer></script>
+    </section>
+  ) : (
+    <section class="dh-section" aria-labelledby="sec-reading-cats">
+      <div class="dh-disclosure-bar">
+        专题长文正在编辑整理中，上线后将在此按发布时间与主题分类完整展示。当前您可以先浏览 <a href="/nodes/">节点名录</a>、<a href="/compare/">费率对比</a> 与 <a href="/qa/">疑问汇编</a> 获取基础参考资料。
+      </div>
+      <div class="dh-section-head">
+        <h2 id="sec-reading-cats">主题栏目导览</h2>
+      </div>
+      <div class="dh-grid-2">
+        <article class="dh-panel" id="cat-lines">
+          <h3 style="font-family:var(--dh-font-serif);margin-top:0;">线路与协议说明</h3>
+          <p style="color:var(--dh-ink-muted);margin-bottom:0.65rem;">聚焦 IEPL、IPLC、BGP、VLESS、Trojan、流量倍率与延迟指标的客观边界，帮助识别宣传术语与技术事实。</p>
+          <a href="/qa/">查看相关问答 →</a>
+        </article>
+        <article class="dh-panel" id="cat-clients">
+          <h3 style="font-family:var(--dh-font-serif);margin-top:0;">客户端使用指引</h3>
+          <p style="color:var(--dh-ink-muted);margin-bottom:0.65rem;">围绕桌面与移动主流客户端的订阅导入、分流规则、系统代理与常见连接异常排查整理实操步骤。</p>
+          <a href="/nodes/">查看品牌协议支持 →</a>
+        </article>
+        <article class="dh-panel" id="cat-plans">
+          <h3 style="font-family:var(--dh-font-serif);margin-top:0;">资费与周期解析</h3>
+          <p style="color:var(--dh-ink-muted);margin-bottom:0.65rem;">围绕月付、按月重置年付、全年总量包与不限时流量包的折算方法与风险边界提供对照说明。</p>
+          <a href="/compare/">打开费率对比与测算 →</a>
+        </article>
+        <article class="dh-panel" id="cat-risk">
+          <h3 style="font-family:var(--dh-font-serif);margin-top:0;">风险辨析与口径</h3>
+          <p style="color:var(--dh-ink-muted);margin-bottom:0.65rem;">说明如何识别虚假测速、过度宣传与长期预付风险，并公开本站名录排序与商业推广披露准则。</p>
+          <a href="/standards/">查阅评测口径 →</a>
+        </article>
+      </div>
+    </section>
+  )}
+</AtlasLayout>

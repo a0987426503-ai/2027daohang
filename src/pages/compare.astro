@@ -1,0 +1,129 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import { brands, totalReferenceTiers } from '../lib/site';
+import { computePricePerGb, getCycleLabel } from '../data/schema';
+
+const allTiers = brands.flatMap((b) =>
+  b.tiers.map((t) => ({
+    brandName: b.name,
+    brandSlug: b.slug,
+    rank: b.rank,
+    promoCode: b.promoCode,
+    tierName: t.name,
+    cycle: t.cycle,
+    cycleLabel: getCycleLabel(t.cycle),
+    priceCny: t.priceCny,
+    trafficGb: t.trafficGb,
+    perGb: computePricePerGb(t),
+    resetRule: t.resetRule
+  }))
+);
+---
+
+<AtlasLayout
+  title="费率对比与单 GB 成本测算器 | 2027 节点导航站"
+  description="汇总二十家现役服务品牌共七十八档归档参考套餐，支持按计费周期筛选、排序及本地单 GB 折算测算。"
+  canonicalPath="/compare/"
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>费率对比</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>费率对比</h1>
+    <p>集中对比 {brands.length} 家品牌的 {totalReferenceTiers} 档归档参考套餐，并提供本地纯前端单 GB 成本测算器。</p>
+  </div>
+
+  <div class="dh-disclosure-bar">
+    价格口径提示：以下金额均来自 2026-12 归档参考数据，仅作横向算账使用。年付按月重置档位以全年 12 个月总流量折算单 GB 成本；一次性不限时与全年总量包按总流量池直接相除。
+  </div>
+
+  <section class="dh-section dh-panel" id="calculator" aria-labelledby="sec-calc">
+    <h2 id="sec-calc" style="font-family:var(--dh-font-serif);font-size:1.22rem;margin:0 0 0.2rem;">单 GB 成本测算器</h2>
+    <p style="margin:0 0 0.85rem;font-size:0.86rem;color:var(--dh-ink-muted);">本地即时计算，不上传任何数据</p>
+    <div class="dh-grid-4" style="align-items:end;">
+      <div>
+        <label for="calc-price" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">套餐价格（元）</label>
+        <input id="calc-price" class="dh-input" type="number" min="1" step="0.1" value="19" style="width:100%;" />
+      </div>
+      <div>
+        <label for="calc-gb" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">单期流量（GB）</label>
+        <input id="calc-gb" class="dh-input" type="number" min="1" step="1" value="110" style="width:100%;" />
+      </div>
+      <div>
+        <label for="calc-cycle" style="display:block;font-size:0.86rem;color:var(--dh-ink-muted);margin-bottom:0.25rem;">重置周期</label>
+        <select id="calc-cycle" class="dh-select" style="width:100%;">
+          <option value="1">月付 / 一次性 / 全年总量</option>
+          <option value="12">年付（按月重置 × 12）</option>
+        </select>
+      </div>
+      <div class="dh-kv-item" style="padding:0.55rem 0.85rem;">
+        <dt>折算账面单价</dt>
+        <dd id="calc-out" class="dh-mono" style="color:var(--dh-plum);font-size:1.1rem;">¥0.173 / GB</dd>
+      </div>
+    </div>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-table">
+    <div class="dh-section-head">
+      <h2 id="sec-table">归档参考套餐总表</h2>
+      <span id="tier-visible-count" class="dh-mono" style="font-size:0.88rem;color:var(--dh-ink-muted);">共 {allTiers.length} 档</span>
+    </div>
+    <div class="dh-filter-bar">
+      <label for="tier-q" class="dh-sr-only">搜索品牌或套餐</label>
+      <input id="tier-q" class="dh-input" type="search" placeholder="搜索品牌名或套餐名…" />
+      <label for="tier-cycle" class="dh-sr-only">周期筛选</label>
+      <select id="tier-cycle" class="dh-select">
+        <option value="">全部周期</option>
+        <option value="monthly">月付</option>
+        <option value="annual">年付（按月重置）</option>
+        <option value="onetime">一次性不限时</option>
+        <option value="custom">全年共用总量</option>
+      </select>
+      <label for="tier-sort" class="dh-sr-only">排序方式</label>
+      <select id="tier-sort" class="dh-select">
+        <option value="rank">按名录顺位</option>
+        <option value="price-asc">参考价从低到高</option>
+        <option value="pergb-asc">折算单 GB 从低到高</option>
+      </select>
+    </div>
+
+    <div class="dh-ledger-wrap">
+      <table class="dh-ledger">
+        <thead>
+          <tr>
+            <th>品牌</th>
+            <th>套餐名称</th>
+            <th>周期</th>
+            <th>参考价</th>
+            <th>流量配额</th>
+            <th>折算单 GB</th>
+            <th>说明</th>
+          </tr>
+        </thead>
+        <tbody id="tier-tbody">
+          {allTiers.map((row) => (
+            <tr
+              data-tier-row
+              data-text={`${row.brandName} ${row.tierName} ${row.resetRule}`.toLowerCase()}
+              data-cycle={row.cycle}
+              data-rank={row.rank}
+              data-price={row.priceCny}
+              data-pergb={row.perGb}
+            >
+              <td class="dh-nowrap"><a href={`/nodes/${row.brandSlug}/`}>#{row.rank} {row.brandName}</a></td>
+              <td>{row.tierName}</td>
+              <td class="dh-nowrap">{row.cycleLabel}</td>
+              <td class="dh-mono dh-nowrap">¥{row.priceCny}</td>
+              <td class="dh-mono dh-nowrap">{row.trafficGb} GB{row.cycle === 'annual' ? '/月' : ''}</td>
+              <td class="dh-mono dh-nowrap">¥{row.perGb.toFixed(3)}/GB</td>
+              <td>{row.resetRule}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <script is:inline src="/js/compare-tool.js" defer></script>
+</AtlasLayout>

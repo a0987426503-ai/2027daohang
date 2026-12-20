@@ -1,0 +1,128 @@
+{
+  "site": "https://2027daohang.homes",
+  "seed": "2027daohang.homes-v1",
+  "generatedAt": "2026-12-20",
+  "policy": "固定名次（#1/#2/#3/#7/#8/#9）与持久化随机区间（#4-#6、#10-#20）一经锁定全站统一读取，不代表独立客观测速排名。",
+  "order": [
+    {
+      "rank": 1,
+      "slug": "huanqiuti",
+      "name": "环球梯",
+      "rule": "fixed_rank_1"
+    },
+    {
+      "rank": 2,
+      "slug": "dalaoyun",
+      "name": "大佬云",
+      "rule": "fixed_rank_2"
+    },
+    {
+      "rank": 3,
+      "slug": "yunjixiexian",
+      "name": "云界线",
+      "rule": "fixed_rank_3"
+    },
+    {
+      "rank": 4,
+      "slug": "shenxingjiasu",
+      "name": "神行加速",
+      "rule": "persisted_random_4_to_6"
+    },
+    {
+      "rank": 5,
+      "slug": "shandianshu",
+      "name": "闪电鼠",
+      "rule": "persisted_random_4_to_6"
+    },
+    {
+      "rank": 6,
+      "slug": "liulianyun",
+      "name": "榴莲云",
+      "rule": "persisted_random_4_to_6"
+    },
+    {
+      "rank": 7,
+      "slug": "shanyue",
+      "name": "闪跃",
+      "rule": "fixed_rank_7"
+    },
+    {
+      "rank": 8,
+      "slug": "jilianyun",
+      "name": "极连云",
+      "rule": "fixed_rank_8"
+    },
+    {
+      "rank": 9,
+      "slug": "guangsuyun",
+      "name": "光速云",
+      "rule": "fixed_rank_9"
+    },
+    {
+      "rank": 10,
+      "slug": "tiziyun",
+      "name": "梯子云",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 11,
+      "slug": "sujie",
+      "name": "速界",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 12,
+      "slug": "muguangjiasu",
+      "name": "暮光加速",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 13,
+      "slug": "bianyuanjiedian",
+      "name": "边缘节点",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 14,
+      "slug": "langwang",
+      "name": "浪网",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 15,
+      "slug": "kexinyun",
+      "name": "可信云",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 16,
+      "slug": "lingdongyun",
+      "name": "灵动云",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 17,
+      "slug": "kuaili",
+      "name": "快狸",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 18,
+      "slug": "yinxingren",
+      "name": "隐形人",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 19,
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "rule": "persisted_random_10_to_20"
+    },
+    {
+      "rank": 20,
+      "slug": "feiv",
+      "name": "飞V",
+      "rule": "persisted_random_10_to_20"
+    }
+  ]
+}

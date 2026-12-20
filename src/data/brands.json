@@ -1,0 +1,1285 @@
+[
+  {
+    "rank": 1,
+    "slug": "huanqiuti",
+    "name": "环球梯",
+    "rankRule": "fixed_rank_1",
+    "officialUrl": null,
+    "affiliateUrl": "https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0",
+    "inviteCode": "j5VBUvw0",
+    "promoCode": "HQ66",
+    "lineType": "IEPL 物理专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "档位覆盖从学生年付、日常月付到大容量一次性不限时包共十档，结构较为完整，便于根据流量习惯在按月重置与总量池之间切换。",
+    "bestFor": [
+      "需要同时兼顾主力月付与不限时备用包",
+      "重视多档位梯度与优惠码公开信息",
+      "使用支持 VLESS 协议的常见客户端"
+    ],
+    "caveats": "实际可购价格、节点列表与售后规则以服务商结账页面为准；本站未公开其独立晚高峰测速数据。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "hqt-student",
+        "name": "环球学生套餐",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "年付（按月重置 60GB，全年合计 720GB，折合 ¥8.00/月）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-light",
+        "name": "环球轻享",
+        "cycle": "monthly",
+        "priceCny": 19,
+        "trafficGb": 110,
+        "resetRule": "月付（按月重置 110GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-travel",
+        "name": "环球畅游",
+        "cycle": "monthly",
+        "priceCny": 39,
+        "trafficGb": 280,
+        "resetRule": "月付（按月重置 280GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-plus",
+        "name": "环球进阶",
+        "cycle": "monthly",
+        "priceCny": 52,
+        "trafficGb": 420,
+        "resetRule": "月付（按月重置 420GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-pro",
+        "name": "环球尊享",
+        "cycle": "monthly",
+        "priceCny": 69,
+        "trafficGb": 600,
+        "resetRule": "月付（按月重置 600GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-geek",
+        "name": "环球极客",
+        "cycle": "monthly",
+        "priceCny": 128,
+        "trafficGb": 1200,
+        "resetRule": "月付（按月重置 1200GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-backup",
+        "name": "环球备用包",
+        "cycle": "onetime",
+        "priceCny": 39,
+        "trafficGb": 30,
+        "resetRule": "一次性不限时（不按月清零）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-go",
+        "name": "环球随行包",
+        "cycle": "onetime",
+        "priceCny": 99,
+        "trafficGb": 80,
+        "resetRule": "一次性不限时（不按月清零）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-flex",
+        "name": "环球灵活包",
+        "cycle": "onetime",
+        "priceCny": 299,
+        "trafficGb": 400,
+        "resetRule": "一次性不限时（不按月清零）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "hqt-mega",
+        "name": "环球海量包",
+        "cycle": "onetime",
+        "priceCny": 688,
+        "trafficGb": 1000,
+        "resetRule": "一次性不限时（不按月清零）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 2,
+    "slug": "dalaoyun",
+    "name": "大佬云",
+    "rankRule": "fixed_rank_2",
+    "officialUrl": null,
+    "affiliateUrl": "https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa",
+    "inviteCode": "Iz1GlCVa",
+    "promoCode": "dly88",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档参考含七档套餐，同时覆盖年付活动包、四档阶梯月付与两档一次性买断包，适合月度用量在 100GB 至 600GB 之间的用户比较。",
+    "bestFor": [
+      "月度流量处于中高区间且偏好阶梯选择",
+      "希望搭配同品牌一次性不清零包",
+      "使用支持 VLESS 的跨平台软件"
+    ],
+    "caveats": "优惠码适用范围与实时活动以官方结算页为准；晚高峰吞吐与延迟尚未在本站进行实测。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "dly-annual",
+        "name": "年付活动包 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-m1",
+        "name": "月付 100GB",
+        "cycle": "monthly",
+        "priceCny": 19.99,
+        "trafficGb": 100,
+        "resetRule": "按月续费 · 每月重计 100GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-m2",
+        "name": "进阶 150GB",
+        "cycle": "monthly",
+        "priceCny": 25,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-m3",
+        "name": "凌云·基础版 300GB",
+        "cycle": "monthly",
+        "priceCny": 43,
+        "trafficGb": 300,
+        "resetRule": "按月续费 · 每月重计 300GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-m4",
+        "name": "御云·高级版 600GB",
+        "cycle": "monthly",
+        "priceCny": 73,
+        "trafficGb": 600,
+        "resetRule": "按月续费 · 每月重计 600GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-o1",
+        "name": "闲云·随心包 78GB",
+        "cycle": "onetime",
+        "priceCny": 99,
+        "trafficGb": 78,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "dly-o2",
+        "name": "悠云·长享包 160GB",
+        "cycle": "onetime",
+        "priceCny": 199,
+        "trafficGb": 160,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 3,
+    "slug": "yunjixiexian",
+    "name": "云界线",
+    "rankRule": "fixed_rank_3",
+    "officialUrl": null,
+    "affiliateUrl": "https://pps12.yunjiexianaff.com/#/?code=6Y9vSMcc",
+    "inviteCode": "6Y9vSMcc",
+    "promoCode": "yjx888",
+    "lineType": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档方案精简清晰，主打 150GB 月付和每月 60GB 的年付特惠两档，减少繁琐档位对比，适合日常需求明确的中轻度读者。",
+    "bestFor": [
+      "不需要大量复杂档位的简洁选型",
+      "月均流量约 60GB–150GB",
+      "希望优先核对单月或年付基础支出"
+    ],
+    "caveats": "目前归档资料未列示一次性不限时流量包；实际节点分布与解锁表现未公开实测。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "yjx-m1",
+        "name": "月付 150GB",
+        "cycle": "monthly",
+        "priceCny": 22,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "yjx-a1",
+        "name": "年付特惠 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "slug": "shenxingjiasu",
+    "name": "神行加速",
+    "rankRule": "persisted_random_4_to_6",
+    "officialUrl": null,
+    "affiliateUrl": "https://pps123.shenxingaff.com/#/?code=6tQ7zHUc",
+    "inviteCode": "6tQ7zHUc",
+    "promoCode": "sx0077",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档方案涵盖年付特惠包及 120GB、260GB、520GB 三档月付，面向常规与高频两类月度需求，优惠码为 sx0077。",
+    "bestFor": [
+      "需要 260GB 或 520GB 档位月度配额",
+      "希望先做账面单 GB 横向比较",
+      "配合支持 VLESS 的常规桌面/移动客户端"
+    ],
+    "caveats": "目前无一次性流量包归档记录；实测延迟、流媒体解锁与退款细节均未检测或未公开。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "sx-a1",
+        "name": "神行·年付特惠版 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sx-m1",
+        "name": "神行·尝鲜包 120GB",
+        "cycle": "monthly",
+        "priceCny": 23,
+        "trafficGb": 120,
+        "resetRule": "按月续费 · 每月重计 120GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sx-m2",
+        "name": "神行·基础包 260GB",
+        "cycle": "monthly",
+        "priceCny": 40,
+        "trafficGb": 260,
+        "resetRule": "按月续费 · 每月重计 260GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sx-m3",
+        "name": "神行·尊享包 520GB",
+        "cycle": "monthly",
+        "priceCny": 72,
+        "trafficGb": 520,
+        "resetRule": "按月续费 · 每月重计 520GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "slug": "shandianshu",
+    "name": "闪电鼠",
+    "rankRule": "persisted_random_4_to_6",
+    "officialUrl": null,
+    "affiliateUrl": "https://ppsvip01.shandianshuaff.com/#/?code=iDcKeUkn",
+    "inviteCode": "iDcKeUkn",
+    "promoCode": "sds88",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档含一档年付与三档月付（120GB/250GB/500GB），结构紧凑，账面档位间隔清晰，适合先从低档月付试水再按需升级。",
+    "bestFor": [
+      "预算在 ¥22–¥70 月付区间",
+      "偏好紧凑清晰的三档月付设计",
+      "使用 VLESS 兼容客户端"
+    ],
+    "caveats": "归档不含不限时流量包；优惠码 sds88 及套餐状态以服务商结算页为准，未附实测数据。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "sds-a1",
+        "name": "限时钜惠小包 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sds-m1",
+        "name": "闪电鼠·轻快版 120GB",
+        "cycle": "monthly",
+        "priceCny": 22,
+        "trafficGb": 120,
+        "resetRule": "按月续费 · 每月重计 120GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sds-m2",
+        "name": "闪电鼠·疾速版 250GB",
+        "cycle": "monthly",
+        "priceCny": 40,
+        "trafficGb": 250,
+        "resetRule": "按月续费 · 每月重计 250GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sds-m3",
+        "name": "闪电鼠·雷霆版 500GB",
+        "cycle": "monthly",
+        "priceCny": 70,
+        "trafficGb": 500,
+        "resetRule": "按月续费 · 每月重计 500GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "slug": "liulianyun",
+    "name": "榴莲云",
+    "rankRule": "persisted_random_4_to_6",
+    "officialUrl": null,
+    "affiliateUrl": "https://pps123.liulianyunaff.com/#/?code=MsZP3u7G",
+    "inviteCode": "MsZP3u7G",
+    "promoCode": "ll88",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "提供五档参考套餐，从年付特惠 60GB/月起步，月付跨度涵盖 140GB 至 750GB，梯度平滑，便于按月度消耗逐级调整。",
+    "bestFor": [
+      "需要 260GB 以上较大月付流量",
+      "偏好按月弹性升档的用户",
+      "留意公开优惠码 ll88 的适用条件"
+    ],
+    "caveats": "归档参考表暂不含一次性买断包；实际可用地区与峰值带宽请以官方说明为准。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "lly-a1",
+        "name": "榴莲包·年付特惠版 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lly-m1",
+        "name": "轻享包 140GB",
+        "cycle": "monthly",
+        "priceCny": 24,
+        "trafficGb": 140,
+        "resetRule": "按月续费 · 每月重计 140GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lly-m2",
+        "name": "畅享包 260GB",
+        "cycle": "monthly",
+        "priceCny": 40,
+        "trafficGb": 260,
+        "resetRule": "按月续费 · 每月重计 260GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lly-m3",
+        "name": "尊享包 420GB",
+        "cycle": "monthly",
+        "priceCny": 60,
+        "trafficGb": 420,
+        "resetRule": "按月续费 · 每月重计 420GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lly-m4",
+        "name": "榴莲王 750GB",
+        "cycle": "monthly",
+        "priceCny": 100,
+        "trafficGb": 750,
+        "resetRule": "按月续费 · 每月重计 750GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "slug": "shanyue",
+    "name": "闪跃",
+    "rankRule": "fixed_rank_7",
+    "officialUrl": null,
+    "affiliateUrl": "https://pps123.flashleapaff.com/#/?code=bXTk7wDp",
+    "inviteCode": "bXTk7wDp",
+    "promoCode": "shanyue",
+    "lineType": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "档位形式较丰富（六档），除常规月付与年付 60GB/月外，还提供极轻量 5GB 月付试水包与全年共用 1TB 总量包。",
+    "bestFor": [
+      "需要极低预算月度连通测试（5GB）",
+      "希望全年自由分配 1TB 弹性流量",
+      "月度波动大的办公或研究用户"
+    ],
+    "caveats": "请注意 1TB 档位为全年总量池而非每月 1TB；具体倍率与测速成绩未在本站验证。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "sy-mini",
+        "name": "微光 Mini 5GB",
+        "cycle": "monthly",
+        "priceCny": 8,
+        "trafficGb": 5,
+        "resetRule": "按月续费 · 每月重计 5GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sy-m1",
+        "name": "闪动 Flicker 150GB",
+        "cycle": "monthly",
+        "priceCny": 24,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sy-m2",
+        "name": "飞跃 Leap 300GB",
+        "cycle": "monthly",
+        "priceCny": 44,
+        "trafficGb": 300,
+        "resetRule": "按月续费 · 每月重计 300GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sy-m3",
+        "name": "瞬移 Teleport 600GB",
+        "cycle": "monthly",
+        "priceCny": 84,
+        "trafficGb": 600,
+        "resetRule": "按月续费 · 每月重计 600GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sy-c1",
+        "name": "跃迁 Warp 1TB（全年总量）",
+        "cycle": "custom",
+        "priceCny": 134,
+        "trafficGb": 1024,
+        "resetRule": "年付 · 全年共用 1024GB 弹性总量",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sy-a1",
+        "name": "闪跃年付版 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "slug": "jilianyun",
+    "name": "极连云",
+    "rankRule": "fixed_rank_8",
+    "officialUrl": null,
+    "affiliateUrl": "https://vipmjj01.jlyvipaff.com/#/?code=jwCMOvQO",
+    "inviteCode": "jwCMOvQO",
+    "promoCode": "JLY888",
+    "lineType": "IPLC / IEPL 专线",
+    "protocols": [
+      "Trojan",
+      "VLESS"
+    ],
+    "summary": "采用 Trojan 与 VLESS 双协议口径，归档聚焦三档低门槛月付（¥9.9/60GB、¥18/100GB、¥30.5/200GB），适合不想一次性年付的轻中度读者。",
+    "bestFor": [
+      "偏向按月低门槛控制支出",
+      "需要同时备选 Trojan 与 VLESS 协议",
+      "预算在 ¥10–¥31 月付范围"
+    ],
+    "caveats": "已更新为 2026-12-20 最新直链；归档未包含年付与一次性包，真实体验未在本站实测。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "jly-m1",
+        "name": "轻量月付 60GB",
+        "cycle": "monthly",
+        "priceCny": 9.9,
+        "trafficGb": 60,
+        "resetRule": "按月续费 · 每月重计 60GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "jly-m2",
+        "name": "标准月付 100GB",
+        "cycle": "monthly",
+        "priceCny": 18,
+        "trafficGb": 100,
+        "resetRule": "按月续费 · 每月重计 100GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "jly-m3",
+        "name": "进阶 200GB",
+        "cycle": "monthly",
+        "priceCny": 30.5,
+        "trafficGb": 200,
+        "resetRule": "按月续费 · 每月重计 200GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "slug": "guangsuyun",
+    "name": "光速云",
+    "rankRule": "fixed_rank_9",
+    "officialUrl": "https://gscloud.icu/",
+    "affiliateUrl": "https://qscvd.guangzssytt.buzz/#/?code=E0h6nk90",
+    "inviteCode": "E0h6nk90",
+    "promoCode": "AMM",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "现役二十家中归档明确记录有独立无参主域（gscloud.icu）的品牌之一，三档参考套餐涵盖 100GB/200GB 月付及年付特惠 60GB/月。",
+    "bestFor": [
+      "看重独立官网地址与推广直链明确区分",
+      "月均用量在 60GB–200GB",
+      "使用常见 VLESS 客户端"
+    ],
+    "caveats": "官网与推广直链已在数据中分字段保留；结账折扣码 AMM 适用规则请以结算页显示为准。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "gsy-m1",
+        "name": "入门月付 100GB",
+        "cycle": "monthly",
+        "priceCny": 18,
+        "trafficGb": 100,
+        "resetRule": "按月续费 · 每月重计 100GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "gsy-m2",
+        "name": "进阶月付 200GB",
+        "cycle": "monthly",
+        "priceCny": 28,
+        "trafficGb": 200,
+        "resetRule": "按月续费 · 每月重计 200GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "gsy-a1",
+        "name": "年付特惠 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "slug": "tiziyun",
+    "name": "梯子云",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://hbgfko.ladderttt.sbs/#/?code=Sp0UiVhB",
+    "inviteCode": "Sp0UiVhB",
+    "promoCode": null,
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "四种计费结构齐全：两档月付、一档年付保活与一档 120GB 一次性不限时流量包，便于按不同使用周期灵活搭配。",
+    "bestFor": [
+      "同时考虑月付主力与不限时备用",
+      "需要 125GB–350GB 常规流量",
+      "不依赖额外优惠码的直观比价"
+    ],
+    "caveats": "暂无公开优惠码；未进行本站独立晚高峰实测，节点细节以服务商页面为准。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "tzy-m1",
+        "name": "月付 125GB",
+        "cycle": "monthly",
+        "priceCny": 25,
+        "trafficGb": 125,
+        "resetRule": "按月续费 · 每月重计 125GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "tzy-m2",
+        "name": "中阶 350GB",
+        "cycle": "monthly",
+        "priceCny": 60,
+        "trafficGb": 350,
+        "resetRule": "按月续费 · 每月重计 350GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "tzy-a1",
+        "name": "年付保活 60GB/月",
+        "cycle": "annual",
+        "priceCny": 89,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "tzy-o1",
+        "name": "一次性不限时流量包 120GB",
+        "cycle": "onetime",
+        "priceCny": 169,
+        "trafficGb": 120,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 11,
+    "slug": "sujie",
+    "name": "速界",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://pygllc.speedworldaff.cc/#/?code=kcoensXG",
+    "inviteCode": "kcoensXG",
+    "promoCode": "sujie888",
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "两档精简配置：极速版 150GB 月付（¥25）与年付 70GB/月（¥90），折算单价清晰，公开优惠码为 sujie888。",
+    "bestFor": [
+      "寻找全年 840GB 档位的低价年付比价",
+      "偏好两档极简结构的读者",
+      "常规 VLESS 客户端用户"
+    ],
+    "caveats": "暂无大流量档与一次性流量包归档；实际服务条款与延迟表现请以官方信息为准。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "sj-m1",
+        "name": "极速版 150GB",
+        "cycle": "monthly",
+        "priceCny": 25,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "sj-a1",
+        "name": "年付 70GB/月",
+        "cycle": "annual",
+        "priceCny": 90,
+        "trafficGb": 70,
+        "resetRule": "按年续费 · 每月重计 70GB（全年 840GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 12,
+    "slug": "muguangjiasu",
+    "name": "暮光加速",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://wfsdaz.twilightttt.sbs/#/?code=JSEqkYiV",
+    "inviteCode": "JSEqkYiV",
+    "promoCode": null,
+    "lineType": "IPLC / BGP 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档含四档套餐：120GB/300GB 月付、全年共用 70GB 轻量年付总量包以及 150GB 一次性不限时包，兼顾轻量保活与常规办公。",
+    "bestFor": [
+      "偶尔查阅资料需轻量全年总量包",
+      "常规月付 120GB–300GB 场景",
+      "希望同时对比不限时买断方案"
+    ],
+    "caveats": "暂无公开优惠码；请注意“年付轻量 70GB/年”为全年总量而非每月 70GB。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "mg-m1",
+        "name": "月付 120GB",
+        "cycle": "monthly",
+        "priceCny": 20,
+        "trafficGb": 120,
+        "resetRule": "按月续费 · 每月重计 120GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "mg-m2",
+        "name": "标准 300GB",
+        "cycle": "monthly",
+        "priceCny": 40,
+        "trafficGb": 300,
+        "resetRule": "按月续费 · 每月重计 300GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "mg-c1",
+        "name": "年付轻量 70GB/年（全年总量）",
+        "cycle": "custom",
+        "priceCny": 109,
+        "trafficGb": 70,
+        "resetRule": "年付 · 全年共用 70GB 弹性总量",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "mg-o1",
+        "name": "一次性不限时流量包 150GB",
+        "cycle": "onetime",
+        "priceCny": 219,
+        "trafficGb": 150,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 13,
+    "slug": "bianyuanjiedian",
+    "name": "边缘节点",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://wep.edgenovaaff.com/#/?code=mLLL6h6F",
+    "inviteCode": "mLLL6h6F",
+    "promoCode": "xk808",
+    "lineType": "IPLC / VLESS 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档提供两档简洁方案：标准月付 120GB（¥22）与年付 45GB/月（¥98），公开优惠码为 xk808。",
+    "bestFor": [
+      "月均用量不超过 120GB 的轻中度用户",
+      "倾向先通过低额月付检验体验",
+      "支持 VLESS 协议的常见设备"
+    ],
+    "caveats": "暂无大流量高阶月付与不限时包记录；实际线路与速度表现未在本站检测。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "by-m1",
+        "name": "标准 120GB",
+        "cycle": "monthly",
+        "priceCny": 22,
+        "trafficGb": 120,
+        "resetRule": "按月续费 · 每月重计 120GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "by-a1",
+        "name": "年付 45GB/月",
+        "cycle": "annual",
+        "priceCny": 98,
+        "trafficGb": 45,
+        "resetRule": "按年续费 · 每月重计 45GB（全年 540GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 14,
+    "slug": "langwang",
+    "name": "浪网",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://nasitj.wavenetttt.sbs/#/?code=eX0eW9FH",
+    "inviteCode": "eX0eW9FH",
+    "promoCode": null,
+    "lineType": "BGP 多线 / 专线出口",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "summary": "支持 VLESS 与 Trojan 双协议口径，归档含四档：两档月付（150GB/400GB）、年付 80GB/月及 180GB 一次性不限时流量包。",
+    "bestFor": [
+      "希望在 BGP 多线架构下兼容双协议",
+      "需要 80GB/月年付或 180GB 备用包",
+      "重视不同周期之间的横向对比"
+    ],
+    "caveats": "暂无公开优惠码；BGP 入口与专线落地分布、峰值速度未在本站独立测试。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "lw-m1",
+        "name": "月付 150GB",
+        "cycle": "monthly",
+        "priceCny": 30,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lw-m2",
+        "name": "进阶 400GB",
+        "cycle": "monthly",
+        "priceCny": 70,
+        "trafficGb": 400,
+        "resetRule": "按月续费 · 每月重计 400GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lw-a1",
+        "name": "年付标准 80GB/月",
+        "cycle": "annual",
+        "priceCny": 119,
+        "trafficGb": 80,
+        "resetRule": "按年续费 · 每月重计 80GB（全年 960GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "lw-o1",
+        "name": "一次性不限时流量包 180GB",
+        "cycle": "onetime",
+        "priceCny": 239,
+        "trafficGb": 180,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 15,
+    "slug": "kexinyun",
+    "name": "可信云",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://everett7623.kosingaff.com/#/?code=sFKkfEYs",
+    "inviteCode": "sFKkfEYs",
+    "promoCode": "kxy80",
+    "lineType": "IPLC / IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档保持精简双档位：基础月付 150GB 与年费 60GB/月，公开优惠码为 kxy80，适合需要快速决策的读者。",
+    "bestFor": [
+      "偏向简洁透明的两档选择",
+      "月均流量约 60GB–150GB",
+      "使用 VLESS 协议客户端"
+    ],
+    "caveats": "暂无大流量高阶档位与一次性买断包归档；优惠码规则与实测性能未验证。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "kxy-m1",
+        "name": "基础版 150GB",
+        "cycle": "monthly",
+        "priceCny": 25,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "kxy-a1",
+        "name": "年费礼包 60GB/月",
+        "cycle": "annual",
+        "priceCny": 96,
+        "trafficGb": 60,
+        "resetRule": "按年续费 · 每月重计 60GB（全年 720GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 16,
+    "slug": "lingdongyun",
+    "name": "灵动云",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://eascaa.lingdongyunttt.homes/#/?code=RpGCuoDH",
+    "inviteCode": "RpGCuoDH",
+    "promoCode": null,
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "summary": "支持 VLESS 与 Trojan 双协议口径，归档含 100GB/300GB 月付、全年共用 70GB 总量包及 150GB 一次性不限时流量包。",
+    "bestFor": [
+      "需要双协议兼容选项",
+      "希望兼顾低频年付总量包与常规月付",
+      "按总量池进行应急备用规划"
+    ],
+    "caveats": "暂无公开优惠码；请注意年付 70GB 档位为全年共用总量而非按月重置。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "ldy-m1",
+        "name": "月付 100GB",
+        "cycle": "monthly",
+        "priceCny": 20,
+        "trafficGb": 100,
+        "resetRule": "按月续费 · 每月重计 100GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "ldy-m2",
+        "name": "进阶 300GB",
+        "cycle": "monthly",
+        "priceCny": 50,
+        "trafficGb": 300,
+        "resetRule": "按月续费 · 每月重计 300GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "ldy-c1",
+        "name": "年付 70GB/年（全年总量）",
+        "cycle": "custom",
+        "priceCny": 99,
+        "trafficGb": 70,
+        "resetRule": "年付 · 全年共用 70GB 弹性总量",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "ldy-o1",
+        "name": "一次性不限时流量包 150GB",
+        "cycle": "onetime",
+        "priceCny": 199,
+        "trafficGb": 150,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 17,
+    "slug": "kuaili",
+    "name": "快狸",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F",
+    "inviteCode": "e0cAmK7F",
+    "promoCode": "kl888",
+    "lineType": "IPLC / 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "当前归档仅收录一档年付方案（¥120，每月 30–50GB，本站统一按下限 30GB 保守折算），优惠码为 kl888。",
+    "bestFor": [
+      "仅需极轻度长期年付保活",
+      "不介意先按保守下限评估单价",
+      "使用 VLESS 协议客户端"
+    ],
+    "caveats": "归档无月付试用档位与一次性流量包，建议下单前先在服务商官网确认实际月度额度规则。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "kl-a1",
+        "name": "年付 30~50GB/月",
+        "cycle": "annual",
+        "priceCny": 120,
+        "trafficGb": 30,
+        "resetRule": "按年续费 · 每月重计 30–50GB（按 30GB 下限折算）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 18,
+    "slug": "yinxingren",
+    "name": "隐形人",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://rfadteb.invisibleattt.sbs/#/?code=eoNgb3g7",
+    "inviteCode": "eoNgb3g7",
+    "promoCode": null,
+    "lineType": "IEPL / IPLC 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "四档涵盖 144GB/360GB 月付、年付轻量 80GB/月与 160GB 一次性不限时流量包，覆盖日常、高频和备用三种形态。",
+    "bestFor": [
+      "月均流量在 80GB–360GB 区间",
+      "希望比较同品牌年付和买断包差异",
+      "常规 VLESS 多平台使用"
+    ],
+    "caveats": "暂无公开优惠码；未进行本站晚高峰实测，退款与日志策略未公开核验。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "yxr-m1",
+        "name": "月付 144GB",
+        "cycle": "monthly",
+        "priceCny": 24,
+        "trafficGb": 144,
+        "resetRule": "按月续费 · 每月重计 144GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "yxr-m2",
+        "name": "黄金 360GB",
+        "cycle": "monthly",
+        "priceCny": 48,
+        "trafficGb": 360,
+        "resetRule": "按月续费 · 每月重计 360GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "yxr-a1",
+        "name": "年付轻量 80GB/月",
+        "cycle": "annual",
+        "priceCny": 109,
+        "trafficGb": 80,
+        "resetRule": "按年续费 · 每月重计 80GB（全年 960GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "yxr-o1",
+        "name": "一次性不限时流量包 160GB",
+        "cycle": "onetime",
+        "priceCny": 229,
+        "trafficGb": 160,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 19,
+    "slug": "guangnianti",
+    "name": "光年梯",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://gnt001.gntvipaff.cc/#/?code=bB9oEFva",
+    "inviteCode": "bB9oEFva",
+    "promoCode": "GNT80",
+    "lineType": "IEPL 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档含三档入门至进阶方案：110GB/220GB 两档月付以及每月 50GB 的低价年付档位，适合日常阅读与轻度办公场景。",
+    "bestFor": [
+      "月均需求在 50GB–220GB 之间",
+      "关注低价入门月付折算单价",
+      "使用 VLESS 支持客户端"
+    ],
+    "caveats": "已更新为 2026-12-20 最新推广直链；优惠码 GNT80 适用条件以官方结算页为准。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "gnt-m1",
+        "name": "入门月付 110GB",
+        "cycle": "monthly",
+        "priceCny": 18,
+        "trafficGb": 110,
+        "resetRule": "按月续费 · 每月重计 110GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "gnt-m2",
+        "name": "晋级 220GB",
+        "cycle": "monthly",
+        "priceCny": 34,
+        "trafficGb": 220,
+        "resetRule": "按月续费 · 每月重计 220GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "gnt-a1",
+        "name": "年付 50GB/月",
+        "cycle": "annual",
+        "priceCny": 89,
+        "trafficGb": 50,
+        "resetRule": "按年续费 · 每月重计 50GB（全年 600GB）",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  },
+  {
+    "rank": 20,
+    "slug": "feiv",
+    "name": "飞V",
+    "rankRule": "persisted_random_10_to_20",
+    "officialUrl": null,
+    "affiliateUrl": "https://5qf0zkp6ut.flyvttt.sbs/#/?code=gpjPGyNB",
+    "inviteCode": "gpjPGyNB",
+    "promoCode": null,
+    "lineType": "IEPL / BGP 专线",
+    "protocols": [
+      "VLESS"
+    ],
+    "summary": "归档侧重中高阶月付（150GB、380GB、800GB）并配套一档 130GB 一次性不限时流量包，适合月度流量跨度大的读者对比。",
+    "bestFor": [
+      "需要 380GB 或 800GB 大流量月付",
+      "需要搭配不限时流量包作为应急备用",
+      "偏好清晰无折扣依赖的标价比较"
+    ],
+    "caveats": "暂无公开优惠码及年付活动包；实际晚高峰带宽与地区可用性未检测。",
+    "verifiedScope": "2026-12 归档参考口径（未附本站独立晚高峰测速）",
+    "lastUpdated": "2026-12-20",
+    "tiers": [
+      {
+        "id": "fv-m1",
+        "name": "月付 150GB",
+        "cycle": "monthly",
+        "priceCny": 25,
+        "trafficGb": 150,
+        "resetRule": "按月续费 · 每月重计 150GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "fv-m2",
+        "name": "进阶 380GB",
+        "cycle": "monthly",
+        "priceCny": 50,
+        "trafficGb": 380,
+        "resetRule": "按月续费 · 每月重计 380GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "fv-m3",
+        "name": "高端 800GB",
+        "cycle": "monthly",
+        "priceCny": 110,
+        "trafficGb": 800,
+        "resetRule": "按月续费 · 每月重计 800GB",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      },
+      {
+        "id": "fv-o1",
+        "name": "一次性不限时流量包 130GB",
+        "cycle": "onetime",
+        "priceCny": 189,
+        "trafficGb": 130,
+        "resetRule": "一次性买断 · 不清零",
+        "status": "reference_active",
+        "sourceNote": "2026-12 归档参考口径"
+      }
+    ]
+  }
+]

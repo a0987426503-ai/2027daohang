@@ -1,0 +1,1987 @@
+{
+  "generatedAt": "2026-12-20T14:20:59.054Z",
+  "targetProject": "2027 节点导航站",
+  "targetDomain": "https://2027daohang.homes",
+  "mode": "read-only-inventory",
+  "totalHistoricalDirs": 44,
+  "distAvailableCount": 39,
+  "missingDistDirs": [
+    "jichangdaquan.click",
+    "jichangfei.top",
+    "jichangsou.homes",
+    "jichangtu.vip",
+    "tizidaquan.mom"
+  ],
+  "layoutSignalCounts": {
+    "aside": 33,
+    "home-table": 32,
+    "mobile-drawer": 28,
+    "hero-class": 14,
+    "topbar": 8,
+    "sidebar": 1,
+    "inline-grid": 9,
+    "pagefind": 9
+  },
+  "commonNavLabels": [
+    [
+      "首页",
+      10
+    ],
+    [
+      "首页总览",
+      8
+    ],
+    [
+      "排行榜",
+      6
+    ],
+    [
+      "排障手册",
+      6
+    ],
+    [
+      "1v1 对比",
+      5
+    ],
+    [
+      "套餐对比",
+      4
+    ],
+    [
+      "机场排行",
+      4
+    ],
+    [
+      "场景专题",
+      4
+    ],
+    [
+      "站内检索",
+      4
+    ],
+    [
+      "选型指南",
+      3
+    ],
+    [
+      "客户端教程",
+      3
+    ],
+    [
+      "稳健梯队",
+      3
+    ],
+    [
+      "客户端库",
+      3
+    ],
+    [
+      "横向对比",
+      3
+    ],
+    [
+      "六维排行榜",
+      2
+    ],
+    [
+      "机场库",
+      2
+    ],
+    [
+      "品牌档案",
+      2
+    ],
+    [
+      "问答中心",
+      2
+    ],
+    [
+      "站内搜索",
+      2
+    ],
+    [
+      "机场全览",
+      2
+    ],
+    [
+      "1. 选型总览",
+      2
+    ],
+    [
+      "1v1对比",
+      2
+    ],
+    [
+      "选型专题",
+      2
+    ],
+    [
+      "选型百科",
+      2
+    ],
+    [
+      "客户端",
+      2
+    ],
+    [
+      "机场推荐榜",
+      2
+    ],
+    [
+      "价格统计",
+      2
+    ],
+    [
+      "品牌大全",
+      2
+    ],
+    [
+      "深度评测",
+      2
+    ],
+    [
+      "机场选购与避坑指南",
+      2
+    ],
+    [
+      "套餐比价",
+      2
+    ],
+    [
+      "站内全文检索",
+      2
+    ],
+    [
+      "测速过滤与标杆",
+      1
+    ],
+    [
+      "三梯队实力分布",
+      1
+    ],
+    [
+      "主力6强实测",
+      1
+    ],
+    [
+      "20家对比总表",
+      1
+    ],
+    [
+      "专题与24篇干货",
+      1
+    ],
+    [
+      "评分算例与FAQ",
+      1
+    ],
+    [
+      "1. 首页总览与首推",
+      1
+    ],
+    [
+      "2. 场景按需选型",
+      1
+    ]
+  ],
+  "commonBgColors": [
+    [
+      "#FFFFFF",
+      33
+    ],
+    [
+      "#F8FAFC",
+      5
+    ],
+    [
+      "#ECFDF5",
+      4
+    ],
+    [
+      "#F1F5F9",
+      4
+    ],
+    [
+      "#FEF3C7",
+      3
+    ],
+    [
+      "#FEF2F2",
+      3
+    ],
+    [
+      "#FEE2E2",
+      2
+    ],
+    [
+      "#F3F4F6",
+      2
+    ],
+    [
+      "#FFFDF9",
+      2
+    ],
+    [
+      "#F2F4F7",
+      2
+    ],
+    [
+      "#FFFBEB",
+      2
+    ],
+    [
+      "#F7F8F5",
+      2
+    ],
+    [
+      "#F0F3EE",
+      2
+    ],
+    [
+      "#FAF7F2",
+      2
+    ],
+    [
+      "#EFF6FF",
+      2
+    ],
+    [
+      "#F0F4F8",
+      1
+    ],
+    [
+      "#E7F6F0",
+      1
+    ],
+    [
+      "#E6F3FA",
+      1
+    ],
+    [
+      "#FFF3EB",
+      1
+    ],
+    [
+      "#F4F7F6",
+      1
+    ],
+    [
+      "#E6F4EE",
+      1
+    ],
+    [
+      "#F3F5F8",
+      1
+    ],
+    [
+      "#EAEFF5",
+      1
+    ],
+    [
+      "#0D1520",
+      1
+    ],
+    [
+      "#EEF1F2",
+      1
+    ]
+  ],
+  "commonAccentColors": [
+    [
+      "#0F766E",
+      3
+    ],
+    [
+      "#AD582E",
+      3
+    ],
+    [
+      "#1D4ED8",
+      2
+    ],
+    [
+      "#EFF6FF",
+      2
+    ],
+    [
+      "#BFDBFE",
+      2
+    ],
+    [
+      "#183B35",
+      2
+    ],
+    [
+      "#112A26",
+      2
+    ],
+    [
+      "#C56A3D",
+      2
+    ],
+    [
+      "#111827",
+      2
+    ],
+    [
+      "#115E59",
+      2
+    ],
+    [
+      "#0F5132",
+      1
+    ],
+    [
+      "#0B3D26",
+      1
+    ],
+    [
+      "#0D9488",
+      1
+    ],
+    [
+      "#B83A2D",
+      1
+    ],
+    [
+      "#942B20",
+      1
+    ],
+    [
+      "#F5E5E3",
+      1
+    ],
+    [
+      "#1E3A8A",
+      1
+    ],
+    [
+      "#1155CC",
+      1
+    ],
+    [
+      "#0C419E",
+      1
+    ],
+    [
+      "#E9F0FD",
+      1
+    ],
+    [
+      "#B4CCF9",
+      1
+    ],
+    [
+      "#934520",
+      1
+    ],
+    [
+      "#7DC855",
+      1
+    ],
+    [
+      "#68B242",
+      1
+    ],
+    [
+      "#0D150A",
+      1
+    ]
+  ],
+  "candidateNavCollisions": [
+    {
+      "label": "节点总览",
+      "usedByCount": 0
+    },
+    {
+      "label": "服务目录",
+      "usedByCount": 0
+    },
+    {
+      "label": "梯队名单",
+      "usedByCount": 0
+    },
+    {
+      "label": "阅读索引",
+      "usedByCount": 0
+    },
+    {
+      "label": "疑问汇编",
+      "usedByCount": 0
+    },
+    {
+      "label": "费率对比",
+      "usedByCount": 0
+    },
+    {
+      "label": "资费换算",
+      "usedByCount": 0
+    },
+    {
+      "label": "站内查找",
+      "usedByCount": 0
+    },
+    {
+      "label": "评测口径",
+      "usedByCount": 0
+    },
+    {
+      "label": "节点名录",
+      "usedByCount": 0
+    },
+    {
+      "label": "文稿总目",
+      "usedByCount": 0
+    },
+    {
+      "label": "常见疑问",
+      "usedByCount": 0
+    },
+    {
+      "label": "航线总表",
+      "usedByCount": 0
+    },
+    {
+      "label": "套餐精算",
+      "usedByCount": 0
+    }
+  ],
+  "sites": [
+    {
+      "dir": "2027jichangcesu.homes",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027机场测速：机场推荐 2027 稳定高速专线排行、晚高峰实测与选型指南",
+      "navLabels": [
+        "测速过滤与标杆",
+        "三梯队实力分布",
+        "主力6强实测",
+        "六维排行榜",
+        "20家对比总表",
+        "专题与24篇干货",
+        "评分算例与FAQ"
+      ],
+      "bgTokens": [
+        "#F0F4F8",
+        "#FFFFFF",
+        "#E7F6F0",
+        "#E6F3FA",
+        "#FFF3EB"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与实测测速总览：IEPL 专线延迟核验、稳健梯队排行与高性价比选型"
+    },
+    {
+      "dir": "2027jichangdaquan.vip",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 79,
+      "title": "机场推荐 2027：稳定、高速、靠谱专线机场精选与实测选型指南 · 2027机场大全",
+      "navLabels": [
+        "1. 首页总览与首推",
+        "2. 场景按需选型",
+        "3. 6 维排行榜切换",
+        "4. 靠谱专线主推",
+        "5. 20 家综合总榜",
+        "6. 梯队与常见问答",
+        "场景选型专题",
+        "选购与分流指南",
+        "客户端适配指南",
+        "故障排查手册",
+        "评测评分标准",
+        "站内速查检索"
+      ],
+      "bgTokens": [
+        "#F4F7F6",
+        "#E6F4EE",
+        "#FEF3C7",
+        "#FEE2E2"
+      ],
+      "accentTokens": [
+        "#0F5132",
+        "#0B3D26",
+        "#0D9488",
+        "#0F766E"
+      ],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "topbar"
+      ],
+      "h1Text": "机场推荐 2027：稳定、高速、靠谱专线机场精选与实测选型指南"
+    },
+    {
+      "dir": "2027jichangku.homes",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 311,
+      "title": "2027机场库 — 20家核心机场规格档案与全栈代理工程资料库",
+      "navLabels": [
+        "机场库",
+        "算价比对",
+        "图示库",
+        "问答库"
+      ],
+      "bgTokens": [
+        "#F3F5F8",
+        "#FFFFFF",
+        "#F8FAFC",
+        "#EAEFF5",
+        "#0D1520"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "sidebar",
+        "aside",
+        "mobile-drawer",
+        "inline-grid",
+        "topbar"
+      ],
+      "h1Text": "2027机场库：可核验的 20 家核心机场档案与全栈代理工程终端"
+    },
+    {
+      "dir": "2027jichangseo.pro",
+      "access": "ok",
+      "framework": "astro ^5.16.0",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 242,
+      "title": "2027机场精选 Pro — 机场排行榜、品牌档案与选购决策手册",
+      "navLabels": [
+        "排行榜",
+        "品牌档案",
+        "套餐对比",
+        "指南库",
+        "文章精选",
+        "问答中心",
+        "工具箱",
+        "站内搜索"
+      ],
+      "bgTokens": [
+        "#EEF1F2",
+        "#FAFBFC",
+        "#E3E8EA",
+        "#E6EAEB",
+        "#DDE3E6"
+      ],
+      "accentTokens": [
+        "#B83A2D",
+        "#942B20",
+        "#F5E5E3"
+      ],
+      "layoutSignals": [
+        "aside",
+        "pagefind",
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "克制、可查证的机场选购与对比目录"
+    },
+    {
+      "dir": "2027jichangshequ.VIP",
+      "access": "ok",
+      "framework": "astro ^5.7.0",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐：稳定高速 IEPL 专线机场排行与套餐性价比实测 — 2027机场社区",
+      "navLabels": [
+        "首页",
+        "机场排行",
+        "机场全览",
+        "1v1 对比",
+        "↑ 顶部",
+        "1. 选型总览",
+        "2. 瞬时筛选",
+        "3. 六维榜单",
+        "4. 20家总表",
+        "5. 主推6强",
+        "6. 百科与FAQ"
+      ],
+      "bgTokens": [
+        "#141210",
+        "#1D1A17"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐与稳定高速专线评测：月付门槛、单价精算与靠谱选型"
+    },
+    {
+      "dir": "2027jichangsou.top",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 133,
+      "title": "2027 机场推荐与专线评测总榜：稳定高速、性价比方案优选 - 2027机场搜",
+      "navLabels": [
+        "首页总览",
+        "机场总榜",
+        "6维榜单",
+        "1v1对比",
+        "选型专题",
+        "梯队评级",
+        "选型百科",
+        "客户端",
+        "排障手册",
+        "预算测算",
+        "20家总览",
+        "精选6强",
+        "专题与客户端",
+        "24篇干货",
+        "梯队与FAQ"
+      ],
+      "bgTokens": [
+        "#F5F6F8",
+        "#FFFFFF",
+        "#ECEFF4",
+        "#ECFDF5",
+        "#F0F9FF"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐与专线评测总榜：稳定高速、性价比方案优选"
+    },
+    {
+      "dir": "2027jichangsys.blog",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐与实测实验室：稳定高速专线机场推荐、三梯队评级与高性价比优选排行 · 2027机场实验室",
+      "navLabels": [
+        "标杆与速配台",
+        "三梯队分层",
+        "六维专项榜",
+        "主力 6 强",
+        "20 家对比表",
+        "专题与 24 篇干货",
+        "评分算例与问答"
+      ],
+      "bgTokens": [
+        "#F5F3F7",
+        "#FFFFFF",
+        "#E8F6F5",
+        "#F9EFF6",
+        "#FEF6E9"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与实测实验室：稳定高速专线机场评测、三梯队分级与优选排行"
+    },
+    {
+      "dir": "2027jichangtop1.top",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 85,
+      "title": "2027 机场推荐总榜：稳定高速专线与高性价比好用梯子实测 — 2027机场top1",
+      "navLabels": [
+        "首页总览",
+        "机场推荐全览",
+        "六维专项榜单",
+        "1v1 横向对比",
+        "八大场景推荐",
+        "三梯队实力榜",
+        "套餐价格大全",
+        "选型指南",
+        "客户端教程",
+        "排障手册",
+        "评测方法论",
+        "全库对比矩阵",
+        "场景与客户端",
+        "主力双栏精评",
+        "六维榜单与梯队",
+        "验线与问答"
+      ],
+      "bgTokens": [
+        "#F2F3EE",
+        "#FFFFFF",
+        "#ECF4E6",
+        "#FEF9E7",
+        "#F3F4F6"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐：稳定专线实测、单价对比与靠谱选型总览"
+    },
+    {
+      "dir": "2027jichangtuijian.mom",
+      "access": "ok",
+      "framework": "astro ^5.7.0",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 88,
+      "title": "2027 机场推荐：稳定高速 IEPL 专线机场排行、套餐性价比与防坑选型指南",
+      "navLabels": [
+        "首页总览",
+        "2027 榜单",
+        "方案对比",
+        "品牌索引"
+      ],
+      "bgTokens": [
+        "#FAF8F5",
+        "#FFFFFF",
+        "#E7E2D8"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐：稳定高速 IEPL 专线机场排行、套餐性价比与防坑选型指南"
+    },
+    {
+      "dir": "2027jichangtujian.vip",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐与专线梯子图鉴：稳定高速机场实测榜单 — 2027机场图鉴",
+      "navLabels": [
+        "首页",
+        "机场排行",
+        "机场图鉴",
+        "场景专题",
+        "干货百科"
+      ],
+      "bgTokens": [
+        "#09111E",
+        "#101B2E",
+        "#0F2C33",
+        "#1F1838",
+        "#262015"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐与专线实测图鉴：精选 20 家稳定高速机场选型指南"
+    },
+    {
+      "dir": "2027jiediantuijian.mom",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 259,
+      "title": "2027节点推荐：机场推荐排行榜、节点线路拓扑与20家核心档案台",
+      "navLabels": [
+        "首页",
+        "机场推荐榜▾",
+        "环球梯一号▾",
+        "20家机场库▾",
+        "节点与线路▾",
+        "算价与工具▾"
+      ],
+      "bgTokens": [
+        "#F6F3EC",
+        "#EDE8DC",
+        "#FFFDF9",
+        "#F2EEE4"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "home-table",
+        "pagefind",
+        "mobile-drawer",
+        "topbar"
+      ],
+      "h1Text": "2027节点推荐：以专线拓扑与实盘口径，理清 20 家核心机场选型边界"
+    },
+    {
+      "dir": "2027kexueshangwang.homes",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 79,
+      "title": "2027科学上网｜20家品牌参数核验、57条套餐单GB精算与选型工作台",
+      "navLabels": [
+        "首页工作台",
+        "20家品牌库",
+        "套餐对比",
+        "单GB算价器",
+        "优惠码核验",
+        "原创手册",
+        "旗舰推荐：环球梯（huanqiuti）",
+        "候选观察区（3家）"
+      ],
+      "bgTokens": [
+        "#F2F5F9",
+        "#FFFFFF",
+        "#E8EEF6",
+        "#F8FAFD",
+        "#0F172A"
+      ],
+      "accentTokens": [
+        "#1D4ED8",
+        "#1E3A8A",
+        "#EFF6FF",
+        "#BFDBFE"
+      ],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "算清科学上网真实成本，核对 20 家品牌公开参数与计费边界"
+    },
+    {
+      "dir": "2027mofashangwang.click",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 91,
+      "title": "2027 机场推荐与魔法上网技术文档：稳定高速专线评测与三梯队选型指南 · 2027魔法上网",
+      "navLabels": [],
+      "bgTokens": [
+        "#F6F8FA",
+        "#FFFFFF",
+        "#E9F6F8",
+        "#EDF4FA",
+        "#F2F4F7"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与魔法上网技术文档：稳定高速专线评测与三梯队选型指南"
+    },
+    {
+      "dir": "2027mofatizi.top",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 91,
+      "title": "2027 机场推荐与魔法梯子学术简报：稳定、高速、靠谱专线机场实测与梯队指南 · 2027魔法梯子",
+      "navLabels": [
+        "§ 01 刊首导读",
+        "§ 02 多列简报矩阵",
+        "§ 03 三梯队索引条",
+        "§ 04 六维多列榜单",
+        "§ 05 六强精选专栏",
+        "§ 06 专题与研究文库",
+        "§ 07 公式、联络与问答"
+      ],
+      "bgTokens": [
+        "#F2F4F8",
+        "#FFFFFF",
+        "#EBF0FA",
+        "#E9F4F9",
+        "#EEF1F6"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与魔法梯子学术简报：稳定、高速、靠谱专线机场评测与梯队指南"
+    },
+    {
+      "dir": "2027tizicha.xyz",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐与稳定梯子查验中心：高速专线机场排行、三梯队对比与实战指南 · 2027梯子查",
+      "navLabels": [
+        "首页",
+        "机场排行",
+        "机场全览",
+        "三梯队",
+        "1v1 对比",
+        "场景专题",
+        "干货指南",
+        "1. 智查检索台",
+        "2. 三梯队总览",
+        "3. #1 环球梯",
+        "4. 六维排行榜",
+        "5. 20家总表",
+        "6. 专题与24干货",
+        "7. 问答与口径"
+      ],
+      "bgTokens": [
+        "#EDEFF4",
+        "#FFFFFF"
+      ],
+      "accentTokens": [
+        "#1155CC",
+        "#0C419E",
+        "#E9F0FD",
+        "#B4CCF9"
+      ],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与梯子查验引擎：稳定专线机场排行、三梯队对比与靠谱选型"
+    },
+    {
+      "dir": "2027tizidaquan.homes",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 79,
+      "title": "2027 机场推荐与稳定专线梯子评测指南：高速机场排名、套餐对比与客户端教程 · 2027梯子大全",
+      "navLabels": [
+        "首页总览",
+        "机场推荐榜",
+        "机场评测大全",
+        "1v1 对比",
+        "分场景推荐",
+        "稳健梯队",
+        "行情统计",
+        "客户端教程",
+        "选购与进阶",
+        "排障手册",
+        "评测标准",
+        "关于我们",
+        "更新日志",
+        "中立声明",
+        "站内检索",
+        "1. 选型总览",
+        "2. 八大场景推荐",
+        "3. 多维榜单对比",
+        "4. 20 家总览表",
+        "5. 一线精选 6 家",
+        "6. 梯队、算例与 FAQ"
+      ],
+      "bgTokens": [
+        "#F8FAFC",
+        "#FFFFFF",
+        "#ECFDF5",
+        "#FFFBEB",
+        "#F1F5F9"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐：稳定高速专线梯子评测与选型指南"
+    },
+    {
+      "dir": "2027tiziku.blog",
+      "access": "ok",
+      "framework": "astro ^7.5.0",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 310,
+      "title": "梯子库 (2027tiziku.blog) — 核心 20 家机场档案、61 档单 GB 算价与六馆工程手册",
+      "navLabels": [
+        "机场档案",
+        "套餐算价",
+        "专题文库",
+        "FAQ 与图示",
+        "首页",
+        "机场库",
+        "算价/优惠"
+      ],
+      "bgTokens": [
+        "#FBF9F5"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "inline-grid",
+        "topbar"
+      ],
+      "h1Text": "不只是机场名单，而是可算价、可追源头的代理决策工作台"
+    },
+    {
+      "dir": "2027tizishangwang.blog",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 68,
+      "title": "2027梯子上网 - 机场品牌评测、套餐参数对比与网络技术博客",
+      "navLabels": [
+        "首页",
+        "排行榜",
+        "套餐对比",
+        "品牌测评",
+        "知识中心",
+        "场景专题",
+        "测评方法",
+        "首页当前页",
+        "20 家排行榜",
+        "套餐横向对比"
+      ],
+      "bgTokens": [
+        "#F7F8F5",
+        "#FFFFFF",
+        "#F0F3EE",
+        "#FBFDF9",
+        "#EEF2EC"
+      ],
+      "accentTokens": [
+        "#183B35",
+        "#112A26",
+        "#C56A3D",
+        "#AD582E",
+        "#934520"
+      ],
+      "layoutSignals": [
+        "mobile-drawer"
+      ],
+      "h1Text": "以工程视角拆解网络协议，用统一标尺评测机场品牌"
+    },
+    {
+      "dir": "2027tizishequ.mom",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐与稳定专线实测社区：高速机场榜单与梯子选型指南 · 2027梯子社区",
+      "navLabels": [
+        "首页",
+        "机场排行",
+        "三梯队总览",
+        "1v1 对比",
+        "场景专题",
+        "全部专题总览 (8大类)",
+        "20元内便宜月付",
+        "年付高性价比",
+        "IEPL/IPLC专线",
+        "不限时流量包",
+        "高速大流量",
+        "靠谱老牌机场",
+        "VLESS/Trojan协议",
+        "主备双线容灾"
+      ],
+      "bgTokens": [
+        "#FFFFFF",
+        "#151922",
+        "#E9F7F3",
+        "#EEF2FC",
+        "#FDF4EC"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与稳定梯子社区：高速专线实测榜单、三梯队对比与靠谱选型指南"
+    },
+    {
+      "dir": "2027tizisys.MOM",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 82,
+      "title": "2027 机场推荐与梯子实验室总览：稳定、高速、靠谱专线机场实测指南 · 2027梯子实验室",
+      "navLabels": [
+        "刊首导读与索引01",
+        "三梯队专栏分级02",
+        "6 维实力排行榜03",
+        "主推 6 强精析04",
+        "20 家全景对比表05",
+        "专题与 24 篇百科06"
+      ],
+      "bgTokens": [
+        "#FAF7F2"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 机场推荐与梯子实验室实测总览：稳定、高速、靠谱专线机场优选指南"
+    },
+    {
+      "dir": "2027tizivpn.click",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 76,
+      "title": "2027 机场推荐与梯子 VPN 实测榜单：稳定高速专线节点选型指南 — 2027梯子VPN",
+      "navLabels": [
+        "首页总览",
+        "协议榜单",
+        "机场评测",
+        "1v1对比",
+        "稳健梯队",
+        "场景选型",
+        "价格统计",
+        "客户端库",
+        "选型指南",
+        "排障手册",
+        "站内检索",
+        "条件选型台",
+        "主推六强推荐",
+        "六维排行榜",
+        "稳定机场总览",
+        "专题与教程",
+        "选型问答"
+      ],
+      "bgTokens": [
+        "#12151B",
+        "#1A1E27"
+      ],
+      "accentTokens": [
+        "#7DC855",
+        "#68B242",
+        "#0D150A",
+        "#1A2917",
+        "#7CA7F8"
+      ],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐与专线梯子 VPN 实测指南：稳定高速节点一站对比"
+    },
+    {
+      "dir": "2027tizizhijia.mom",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 73,
+      "title": "2027 机场推荐：稳定高速专线梯子实测榜单与性价比选型 | 2027梯子之家",
+      "navLabels": [
+        "首页总览",
+        "六维榜单",
+        "精选机场",
+        "1v1 对比",
+        "场景推荐",
+        "三梯队榜",
+        "价格统计",
+        "选型指南",
+        "客户端库",
+        "排障手册",
+        "站内检索"
+      ],
+      "bgTokens": [
+        "#F7F6F2",
+        "#EEF7F2",
+        "#EFF4FB",
+        "#FDF2F5"
+      ],
+      "accentTokens": [
+        "#7A1E3D",
+        "#3D5A80"
+      ],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐：稳定高速专线梯子实测榜单与选购指南"
+    },
+    {
+      "dir": "2027tiziznz.click",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 85,
+      "title": "2027 机场推荐：20 家稳定高速专线机场评测与性价比对比指南 | 2027梯子指南针",
+      "navLabels": [
+        "首页总览",
+        "实力榜单",
+        "机场推荐榜",
+        "横向对比",
+        "选型专题",
+        "稳健梯队",
+        "选型百科",
+        "客户端指南",
+        "排障手册",
+        "站内检索",
+        "1. 2027 机场推荐总览",
+        "2. 实时条件快筛",
+        "3. 稳健梯队分级",
+        "4. 主推6强套餐对比",
+        "5. 六维榜单与综合总表",
+        "6. 专题指南与FAQ"
+      ],
+      "bgTokens": [
+        "#F3F5F9",
+        "#FFFFFF",
+        "#E6F7F4",
+        "#EFF6FF",
+        "#FEF2F2"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐：20 家稳定高速专线机场评测与性价比对比指南"
+    },
+    {
+      "dir": "2027wendingjichang.click",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 79,
+      "title": "2027 机场推荐与稳定机场推荐：20 家高速专线机场深度测评与避坑指南 - 2027稳定机场",
+      "navLabels": [
+        "首页推荐",
+        "排行榜",
+        "评测",
+        "对比",
+        "专题",
+        "指南",
+        "客户端",
+        "排障",
+        "评分方法",
+        "搜索",
+        "1. 四个核心技术口径",
+        "2. 付款前核对五件事",
+        "3. 稳定机场优选梯队",
+        "4. 20 家专线横向总览",
+        "5. 公开套餐资费明细",
+        "6. 六大维度榜单速览",
+        "7. 量化评分与高分拆解",
+        "8. 可靠性梯队分级一览",
+        "9. 按预算与用途挑选",
+        "10. 专题与客户端指南",
+        "11. 新手避坑与上手步骤",
+        "12. 更新记录、声明与 FAQ"
+      ],
+      "bgTokens": [
+        "#F8FAFC",
+        "#FFFFFF",
+        "#F1F5F9",
+        "#ECFDF5",
+        "#FFFBEB"
+      ],
+      "accentTokens": [
+        "#0F172A",
+        "#1D4ED8",
+        "#1E40AF",
+        "#EFF6FF",
+        "#BFDBFE"
+      ],
+      "layoutSignals": [
+        "aside",
+        "home-table"
+      ],
+      "h1Text": "2027 机场推荐与稳定机场推荐：20 家高速专线机场深度测评与避坑指南"
+    },
+    {
+      "dir": "haoyongjiedian.sbs",
+      "access": "ok",
+      "framework": "astro ^5.7.10",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 242,
+      "title": "好用节点｜2027 中文节点选型手册、20 家核心品牌总榜与单 GB 算价台",
+      "navLabels": [
+        "精选榜单总览",
+        "品牌与套餐总览",
+        "20 家品牌档案库 按梯队与主力协议快速检索品牌",
+        "预算与流量匹配器 按预算上限和月流量匹配推荐档位",
+        "客户端指南总览",
+        "流媒体与家庭共享 大流量月付与多设备同时在线策略",
+        "选型与避坑总览",
+        "全站内容检索 按品牌、套餐、客户端与专题快速定位"
+      ],
+      "bgTokens": [
+        "#F8FAFC",
+        "#FFFFFF",
+        "#F6F9F8",
+        "#FEF3C7",
+        "#DCFCE7"
+      ],
+      "accentTokens": [
+        "#0F766E",
+        "#115E59",
+        "#E6F4F1",
+        "#99D5CD"
+      ],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "中文好用节点选型手册与机场实效决策台"
+    },
+    {
+      "dir": "jichangcc2027.click",
+      "access": "ok",
+      "framework": "astro ^7.5.1",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 200,
+      "title": "2027 独立机场推荐排行榜与横向评测 | 机场观察局",
+      "navLabels": [
+        "首页榜单",
+        "排行榜",
+        "品牌大全",
+        "横向对比",
+        "深度评测",
+        "套餐计算器",
+        "选购指南",
+        "技术百科",
+        "首页榜单 →",
+        "排行榜 →",
+        "品牌大全 →",
+        "横向对比 →",
+        "深度评测 →",
+        "套餐计算器 →",
+        "选购指南 →",
+        "技术百科 →",
+        "200篇规划与采证标准 →",
+        "常见问题与帮助 →",
+        "站内检索 →",
+        "机场推荐首页",
+        "2027 机场推荐排行榜",
+        "20 家机场品牌大全",
+        "20 家机场横向对比",
+        "机场深度评测中心",
+        "机场选购与避坑指南",
+        "第1名：环球梯详页",
+        "第2名：大佬云详页",
+        "第3名：云界线详页"
+      ],
+      "bgTokens": [
+        "#F8FAFC",
+        "#F1F5F9",
+        "#ECFDF5",
+        "#FEF3C7",
+        "#EFF6FF"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "mobile-drawer"
+      ],
+      "h1Text": "2027 独立机场推荐排行榜"
+    },
+    {
+      "dir": "jichangdaquan.click",
+      "access": "ok",
+      "framework": "vitepress ^1.6.3",
+      "hasSrc": false,
+      "hasDist": false,
+      "distHtmlCount": 0,
+      "title": "",
+      "navLabels": [],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [],
+      "h1Text": ""
+    },
+    {
+      "dir": "jichangfei.top",
+      "access": "ok",
+      "framework": "vitepress ^1.6.3",
+      "hasSrc": false,
+      "hasDist": false,
+      "distHtmlCount": 0,
+      "title": "",
+      "navLabels": [],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [],
+      "h1Text": ""
+    },
+    {
+      "dir": "jichangjiasu2027.homes",
+      "access": "ok",
+      "framework": "astro ^5.7.13",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 238,
+      "title": "2027 中文机场推荐排行榜、环球梯核心评测与套餐比价门户 | 机场加速2027",
+      "navLabels": [
+        "首页门户",
+        "排行榜",
+        "环球梯专题 NO.1",
+        "品牌库(20)",
+        "深度评测",
+        "横向对比",
+        "套餐比价",
+        "教程百科",
+        "问答中心",
+        "200篇规划与文章",
+        "站内全文检索"
+      ],
+      "bgTokens": [
+        "#F6F8FB",
+        "#EDF1F7",
+        "#FFFFFF",
+        "#FAFBFD"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "让每一次机场选购，都建立在清晰榜单与可核验逻辑之上"
+    },
+    {
+      "dir": "jichangpaihang2027.blog",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 236,
+      "title": "机场排行2027 | 2027稳定机场推荐排行榜、20家品牌档案与套餐精算索引",
+      "navLabels": [
+        "首页",
+        "机场排行榜",
+        "20家品牌",
+        "环球梯专题",
+        "评测中心",
+        "对比中心",
+        "文章中心",
+        "FAQ中心",
+        "站内全文搜索"
+      ],
+      "bgTokens": [
+        "#F9F7F3",
+        "#F1ECE4",
+        "#FFFFFF",
+        "#FCFBF8",
+        "#1C1917"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer",
+        "topbar"
+      ],
+      "h1Text": "以可核验套餐参数与持久化榜单，理清 2027 机场选购决策"
+    },
+    {
+      "dir": "jichangsou.homes",
+      "access": "ok",
+      "framework": "vitepress ^1.6.3",
+      "hasSrc": false,
+      "hasDist": false,
+      "distHtmlCount": 0,
+      "title": "",
+      "navLabels": [],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [],
+      "h1Text": ""
+    },
+    {
+      "dir": "jichangss2027.top",
+      "access": "ok",
+      "framework": "astro ^5.7.10",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 244,
+      "title": "机场搜索2027 — 机场参数检索、参考榜单与套餐对比目录",
+      "navLabels": [
+        "排行榜",
+        "套餐对比",
+        "品牌档案",
+        "客户端教程",
+        "知识与排障",
+        "横向对比工具",
+        "常见问题",
+        "站内搜索"
+      ],
+      "bgTokens": [
+        "#FFFFFF",
+        "#F7F9FC",
+        "#F1F4FA"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "按真实参数检索与比较机场服务"
+    },
+    {
+      "dir": "jichangtu.vip",
+      "access": "ok",
+      "framework": "vitepress ^1.6.3",
+      "hasSrc": false,
+      "hasDist": false,
+      "distHtmlCount": 0,
+      "title": "",
+      "navLabels": [],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [],
+      "h1Text": ""
+    },
+    {
+      "dir": "jichangtu2027.top",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 328,
+      "title": "机场图（jichangtu2027.top）｜20家核心机场坐标图谱、单GB精算与全栈代理图解",
+      "navLabels": [],
+      "bgTokens": [
+        "#FFFFFF",
+        "#F5F7FA"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "机场图：用一张交互坐标图看懂 20 家核心机场与跨境代理工程"
+    },
+    {
+      "dir": "jichangzz2027.mom",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 239,
+      "title": "机场站长2027 — 20强机场锁定榜单、78档资费台账与环球梯选型台",
+      "navLabels": [
+        "IDX站长观察总览",
+        "TOP20强锁定榜单",
+        "HQT#1 环球梯档案",
+        "ALL20家品牌目录",
+        "78P78档套餐台账",
+        "CMP双品牌并排对比",
+        "CAL单GB成本算价器",
+        "MAT预算周期匹配器",
+        "TPC线路与协议专题",
+        "CLI客户端配置指南",
+        "ART200篇选题规划表",
+        "FAQ全站选型 FAQ 库"
+      ],
+      "bgTokens": [
+        "#FCFBF9",
+        "#FFFFFF"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer"
+      ],
+      "h1Text": "机场站长2027：二十强机场实盘台账与 2027 选型工作台"
+    },
+    {
+      "dir": "jiedianceshi2027.homes",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 243,
+      "title": "节点测试2027｜机场品牌推荐榜单、20家SSOT档案与节点自测方法论",
+      "navLabels": [
+        "推荐榜单▾",
+        "机场档案▾",
+        "测试方法论▾",
+        "专题矩阵▾",
+        "实用工具▾",
+        "关于与披露▾",
+        "返回首页总览",
+        "进入 推荐榜单首页",
+        "2027 核心机场总榜",
+        "环球梯 (#1) 权威专刊",
+        "78档参考套餐横向表",
+        "进入 机场档案首页",
+        "20家现役机场库存",
+        "品牌 1v1 对照工作台",
+        "历史隔离与避坑指南",
+        "进入 测试方法论首页",
+        "节点测试口径与规范",
+        "专线线路与传输协议",
+        "客户端调度与兼容性",
+        "进入 专题矩阵首页",
+        "四大专题支柱总览",
+        "200篇内容规划台账",
+        "进入 实用工具首页",
+        "单GB与倍率算价器",
+        "全站 FAQ 问答库",
+        "站内全文检索",
+        "进入 关于与披露首页",
+        "关于节点测试2027",
+        "商业合作与推广披露",
+        "隐私政策与免责声明"
+      ],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "pagefind",
+        "mobile-drawer",
+        "inline-grid",
+        "topbar"
+      ],
+      "h1Text": "节点测试2027：现役二十强机场台账与个人宽带实验站"
+    },
+    {
+      "dir": "kexuetizi2027.click",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 252,
+      "title": "科学梯子2027 (kexuetizi2027.click) — 中文机场推荐排行榜、环球梯专栏与客户端兼容性工作台",
+      "navLabels": [
+        "推荐总榜",
+        "环球梯专栏TOP 1",
+        "机场与套餐库",
+        "客户端与兼容",
+        "线路与协议",
+        "避坑与VPN",
+        "工具与问答",
+        "进入「推荐总榜」专题首页",
+        "2027 核心 20 强总榜",
+        "原创深度评测专栏 (200篇)",
+        "品牌 1v1 选型工作台",
+        "200 篇内容路线图",
+        "进入「环球梯专栏」专题首页",
+        "环球梯第1名权威中心",
+        "环球梯独立品牌档案",
+        "进入「机场与套餐库」专题首页",
+        "20 家现役品牌名录",
+        "78 档套餐比价矩阵",
+        "历史 23 家归档隔离库",
+        "进入「客户端与兼容」专题首页",
+        "12 大主流客户端总览",
+        "Clash Verge Rev 深度指南",
+        "Shadowrocket 小火箭档案",
+        "进入「线路与协议」专题首页",
+        "IEPL / IPLC / BGP 线路库",
+        "VLESS / Trojan / Hy2 协议",
+        "性能指标评估规范",
+        "进入「避坑与VPN」专题首页",
+        "机场避坑与风险分层标准",
+        "VPN、加速器与机场概念辨析",
+        "进入「工具与问答」专题首页",
+        "选型决策工作台",
+        "常见问答百科 (QA Hub)",
+        "全站检索中心",
+        "全站搜索 (Pagefind)",
+        "Telegram 官方联系：@swbl1100"
+      ],
+      "bgTokens": [
+        "#FFFFFF",
+        "#FAFAFA",
+        "#F4F4F5"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer"
+      ],
+      "h1Text": "科学梯子2027：机场推荐排行榜与全栈客户端决策台"
+    },
+    {
+      "dir": "tizidaquan.mom",
+      "access": "ok",
+      "framework": "vitepress ^1.6.3",
+      "hasSrc": false,
+      "hasDist": false,
+      "distHtmlCount": 0,
+      "title": "",
+      "navLabels": [],
+      "bgTokens": [],
+      "accentTokens": [],
+      "layoutSignals": [],
+      "h1Text": ""
+    },
+    {
+      "dir": "tizidaquan2027.top",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 237,
+      "title": "梯子大全2027 — 20家机场排行榜、78档套餐比价与客户端指南",
+      "navLabels": [
+        "总览榜单",
+        "品牌大全",
+        "环球梯专刊",
+        "环球梯核心专题主页固定第1名定位与10档全系解读",
+        "环球梯完整品牌档案10条独立FAQ与协议兼容说明",
+        "套餐比价",
+        "品牌横向对比工作台跨品牌同价位档位直接并排比对",
+        "客户端库",
+        "线路与VPN",
+        "百科文库"
+      ],
+      "bgTokens": [
+        "#F5F3EE",
+        "#ECE8DF",
+        "#FFFFFF",
+        "#F9F8F4"
+      ],
+      "accentTokens": [
+        "#0F3D5E",
+        "#0A2B43",
+        "#E7EFF5",
+        "#C84B31",
+        "#A53B24"
+      ],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "pagefind",
+        "mobile-drawer"
+      ],
+      "h1Text": "20 家机场品牌全景索引与套餐比价决策台"
+    },
+    {
+      "dir": "tizijiasu2027.top",
+      "access": "ok",
+      "framework": "astro ^5.16.6",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 239,
+      "title": "2027 机场推荐排行榜与环球梯深度评测 | 梯子加速2027",
+      "navLabels": [
+        "精选首页",
+        "机场排行 ▾",
+        "品牌档案 ▾",
+        "套餐比价 ▾",
+        "实证评测 ▾",
+        "教程百科 ▾",
+        "常见问答"
+      ],
+      "bgTokens": [
+        "#FAF7F2",
+        "#F2ECE1",
+        "#FFFFFF",
+        "#FFFDF9",
+        "#EAF6F0"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer",
+        "topbar"
+      ],
+      "h1Text": "2027 机场推荐排行榜与套餐价格对比中心"
+    },
+    {
+      "dir": "tizipaihang2027.click",
+      "access": "ok",
+      "framework": "astro ^7.5.2",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 243,
+      "title": "2027 中文机场排行榜、套餐横向比较与单GB成本标尺 — 梯子排行2027",
+      "navLabels": [
+        "首页总览",
+        "排行榜单",
+        "套餐与横评",
+        "精算工具",
+        "指南与客户端",
+        "方法与联系",
+        "首页总览→",
+        "排行榜单→",
+        "套餐与横评→",
+        "精算工具→",
+        "指南与客户端→",
+        "方法与联系→",
+        "全站 FAQ 中心（2,256 条）→",
+        "横向对比台→",
+        "单GB计算器→",
+        "搜索→",
+        "Telegram @swbl1100↗"
+      ],
+      "bgTokens": [
+        "#ECEFF3",
+        "#FFFFFF"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer",
+        "topbar"
+      ],
+      "h1Text": "2027 中文机场排行榜与 78 档套餐横向比较平台"
+    },
+    {
+      "dir": "tizituijian2027.mom",
+      "access": "ok",
+      "framework": "astro ^7.5.0",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 262,
+      "title": "梯子推荐2027：20家机场核心排名、单GB算价与消费者维权指南",
+      "navLabels": [
+        "选型榜单",
+        "服务商库",
+        "算价与优惠",
+        "专题百科",
+        "问答与图解"
+      ],
+      "bgTokens": [
+        "#F8F7F4",
+        "#FFFFFF",
+        "#EFECE6",
+        "#16181D",
+        "#EBF7F2"
+      ],
+      "accentTokens": [
+        "#1B1D21",
+        "#0E5A6F",
+        "#0A4657",
+        "#E6F2F5",
+        "#C25E1A"
+      ],
+      "layoutSignals": [
+        "hero-class",
+        "aside",
+        "home-table",
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "先算清真实单GB与周期规则，再决定把钱花在哪家机场"
+    },
+    {
+      "dir": "tizizhijia2027.click",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 332,
+      "title": "梯子之家2027｜20家核心机场精选榜、套餐精算与全平台配置手册",
+      "navLabels": [
+        "首页",
+        "机场推荐",
+        "排行与对比▾",
+        "套餐矩阵对比多品牌月付/年付/不限时并行对比",
+        "客户端教程▾",
+        "协议与网络▾",
+        "AI与开发代理▾",
+        "排障与百科▾",
+        "系统化故障排查六层排障树、节点超时与订阅恢复",
+        "全站内容检索即时搜索品牌、套餐、教程与问答"
+      ],
+      "bgTokens": [
+        "#FAFAF8",
+        "#FFFFFF"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer",
+        "inline-grid"
+      ],
+      "h1Text": "梯子之家 2027：20 家核心机场精算账本与全平台代理工程手册"
+    },
+    {
+      "dir": "tiziznz2027.mom",
+      "access": "ok",
+      "framework": "astro ^7.4.14",
+      "hasSrc": true,
+      "hasDist": true,
+      "distHtmlCount": 389,
+      "title": "梯子指南针2027：科学上网导航、核心机场榜与代理技术手册",
+      "navLabels": [
+        "首页",
+        "机场推荐▾",
+        "A 组锁定排行榜视图全套餐与规格对比",
+        "A 组优惠码核验汇总核验最新有效代码",
+        "选型算价▾",
+        "机场选购与避坑指南",
+        "套餐横向对比矩阵",
+        "单 GB 与倍率算价器",
+        "客户端▾",
+        "全平台客户端总览",
+        "macOS 与终端环境",
+        "Android 与后台保活",
+        "iOS 与 Shadowrocket 小火箭",
+        "Linux 桌面与服务端 CLI",
+        "OpenWrt 软路由透明代理",
+        "线路协议▾",
+        "代理协议深度百科",
+        "线路类型与出口 IP",
+        "DNS 解析与分流路由",
+        "AI与安全▾",
+        "AI 工具与终端代理专题",
+        "网络安全与防泄漏",
+        "流媒体、游戏与性能观测",
+        "排障百科▾",
+        "六层故障排查专题",
+        "常见问题库 (FAQ)",
+        "网络技术底层百科",
+        "全站文章目录索引"
+      ],
+      "bgTokens": [
+        "#FAF9F6",
+        "#FFFFFF",
+        "#F3F1EC"
+      ],
+      "accentTokens": [],
+      "layoutSignals": [
+        "aside",
+        "home-table",
+        "mobile-drawer"
+      ],
+      "h1Text": "梯子指南针 2027：精准校准你的科学上网与代理网络航向"
+    }
+  ]
+}

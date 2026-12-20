@@ -1,0 +1,55 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import { SITE, brands, totalReferenceTiers } from '../lib/site';
+---
+
+<AtlasLayout
+  title="评测口径与排名规则说明 | 2027 节点导航站"
+  description="公开说明本站二十家品牌名录的排序机制、归档参考套餐口径、中性未检测标注原则以及商业推广披露标准。"
+  canonicalPath="/standards/"
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>评测口径</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>评测口径</h1>
+    <p>本页说明本站数据从何而来、名录顺序如何产生，以及商业合作与客观参考如何清晰区分。</p>
+  </div>
+
+  <div class="dh-section dh-grid-2">
+    <section class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.2rem;margin-top:0;">名录顺序规则</h2>
+      <p style="color:var(--dh-ink-muted);">
+        本站收录 {brands.length} 家现役核心服务品牌（{totalReferenceTiers} 档归档参考套餐）。第 1–3 名及第 7–9 名保持固定展示顺位，第 4–6 名及第 10–20 名在各自区间内经一次随机排列后持久化锁定，确保全站各页面顺位一致。
+      </p>
+      <p style="color:var(--dh-ink-muted);margin-bottom:0;">
+        该顺序属于本站展示规则，<strong>不等同于晚高峰独立测速名次或第三方权威认证</strong>。读者应依据实际预算、周期与协议需求独立决策。
+      </p>
+    </section>
+
+    <section class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.2rem;margin-top:0;">参考数据与中性标注</h2>
+      <p style="color:var(--dh-ink-muted);">
+        套餐名称、参考价格、流量配额与公开优惠码均来自 2026-12 归档参考口径。服务商若调整价格、活动规则或折扣适用范围，一律以对应结账页实时显示为准。
+      </p>
+      <p style="color:var(--dh-ink-muted);margin-bottom:0;">
+        对未公开独立无参主域、暂无公开优惠码或本站尚未开展连续晚高峰实测的项目，页面统一使用中性标注（“未公开”“暂无公开优惠码”“未检测”），不会编造节点数量、延迟图表或用户评分。
+      </p>
+    </section>
+
+    <section class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.2rem;margin-top:0;">推广链接与佣金披露</h2>
+      <p style="color:var(--dh-ink-muted);margin-bottom:0;">
+        站内标记“前往注册”或“访问注册页面”的外部直链完整保留原始域名与邀请参数，不经中间跳转包装，并附带 <code>nofollow sponsored noopener noreferrer</code> 属性。通过此类链接完成注册可能为本站带来佣金，但不改变读者的常规结账价格。
+      </p>
+    </section>
+
+    <section class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.2rem;margin-top:0;">更新日期与勘误机制</h2>
+      <p style="color:var(--dh-ink-muted);margin-bottom:0;">
+        仅当品牌套餐、优惠码或正文信息发生实质性变更并核实后，本站才更新对应条目的修订日期（当前基准：{SITE.dataRefDate}）。如发现资料过时，请通过 <a href="/contact/">联系与勘误</a> 反馈。
+      </p>
+    </section>
+  </div>
+</AtlasLayout>

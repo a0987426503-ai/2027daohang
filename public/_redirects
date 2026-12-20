@@ -1,0 +1,8 @@
+# 禁止任何 /go/ 推广跳转网关；所有推广链接均为保留 #/?code= 的直链。
+# 仅保留历史或常见拼写路径的规范 301（无重定向循环）
+/faq /qa/ 301
+/faq/ /qa/ 301
+/rankings /nodes/ 301
+/rankings/ /nodes/ 301
+/brands /nodes/ 301
+/brands/ /nodes/ 301

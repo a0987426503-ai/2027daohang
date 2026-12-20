@@ -1,0 +1,146 @@
+---
+import AtlasLayout from '../../layouts/AtlasLayout.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import { SITE, publishedArticles, buildFaqJsonLd } from '../../lib/site';
+
+export function getStaticPaths() {
+  return publishedArticles.map((article) => ({
+    params: { slug: article.slug },
+    props: { article }
+  }));
+}
+
+const { article } = Astro.props;
+const canonicalPath = `/articles/${article.slug}/`;
+const articleUrl = `${SITE.url}${canonicalPath}`;
+
+const schemaType = article.articleType === '实操教程' || article.articleType === '故障排查'
+  ? 'TechArticle'
+  : 'Article';
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': schemaType,
+  headline: article.title,
+  description: article.description,
+  datePublished: article.datePublished,
+  dateModified: article.dateModified,
+  inLanguage: 'zh-CN',
+  mainEntityOfPage: articleUrl,
+  image: `${SITE.url}/images/og-atlas.svg`,
+  author: {
+    '@type': 'Organization',
+    name: SITE.name,
+    url: `${SITE.url}/`
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+    url: `${SITE.url}/`
+  }
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: '文稿总目', item: `${SITE.url}/articles/` },
+    { '@type': 'ListItem', position: 3, name: article.title, item: articleUrl }
+  ]
+};
+
+const faqSchema = buildFaqJsonLd(article.faqs);
+---
+
+<AtlasLayout
+  title={`${article.seoTitle} | ${SITE.name}`}
+  description={article.description}
+  canonicalPath={canonicalPath}
+  ogType="article"
+  jsonLd={[articleSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span>
+    <a href="/articles/">文稿总目</a><span>/</span>
+    <span>{article.category}</span>
+  </nav>
+
+  <article class="dh-article">
+    <header class="dh-page-head">
+      <p class="dh-eyebrow" style="margin-bottom:0.55rem;">{article.category} · 约 {article.readingMinutes} 分钟阅读</p>
+      <h1>{article.title}</h1>
+      <p>{article.summary}</p>
+      <div class="dh-article-meta">
+        <span>发布：<time datetime={article.datePublished}>{article.datePublished}</time></span>
+        <span>更新：<time datetime={article.dateModified}>{article.dateModified}</time></span>
+      </div>
+    </header>
+
+    <section class="dh-answer-first" aria-label="核心结论">
+      <h2>核心结论</h2>
+      <p>{article.directAnswer}</p>
+    </section>
+
+    <div class="dh-article-body dh-prose">
+      {article.sections.map((sec) => (
+        <section class="dh-section dh-panel" style="margin-block:1.25rem;">
+          <h2 class="dh-sec-title">{sec.heading}</h2>
+          {sec.paragraphs.map((p) => (
+            <p class="dh-p">{p}</p>
+          ))}
+          {sec.bullets && sec.bullets.length > 0 && (
+            <ul class="dh-ul">
+              {sec.bullets.map((b) => <li>{b}</li>)}
+            </ul>
+          )}
+          {sec.table && (
+            <div class="dh-ledger-wrap" style="margin-top:0.9rem;">
+              <table class="dh-ledger">
+                <thead>
+                  <tr>
+                    {sec.table.headers.map((h) => <th>{h}</th>)}
+                  </tr>
+                </thead>
+                <tbody>
+                  {sec.table.rows.map((row) => (
+                    <tr>
+                      {row.map((cell) => <td>{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </section>
+      ))}
+    </div>
+
+    <section class="dh-section dh-grid-2" aria-label="延伸阅读与参考来源">
+      <div class="dh-panel">
+        <h2 class="dh-sec-title">相关站内页面</h2>
+        <ul class="dh-ul">
+          {article.relatedLinks.map((lnk) => (
+            <li><a href={lnk.href}>{lnk.label}</a></li>
+          ))}
+        </ul>
+      </div>
+      <div class="dh-panel">
+        <h2 class="dh-sec-title">参考资料与口径说明</h2>
+        <ul class="dh-ul">
+          {article.references.map((ref) => (
+            <li><strong>{ref.label}</strong>：{ref.note}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="dh-section" aria-labelledby="sec-art-faq">
+      <div class="dh-section-head">
+        <h2 id="sec-art-faq">本文常见问答（{article.faqs.length} 条）</h2>
+        <a href="/qa/">前往疑问汇编 →</a>
+      </div>
+      <FaqAccordion items={article.faqs} idPrefix={article.slug} />
+    </section>
+  </article>
+</AtlasLayout>

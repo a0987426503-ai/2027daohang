@@ -1,0 +1,86 @@
+---
+import { SITE, brands } from '../lib/site';
+
+const topNine = brands.slice(0, 9);
+---
+
+<footer class="dh-colophon">
+  <div class="dh-shell">
+    <div class="dh-colophon-grid">
+      <section aria-labelledby="ft-about">
+        <h2 id="ft-about">站点说明</h2>
+        <p><strong>{SITE.name}</strong></p>
+        <p>独立节点名录与套餐参考平台，按统一字段呈现二十家现役服务品牌的归档参考资料与常见疑问。</p>
+        <p class="dh-mono">{SITE.url}</p>
+      </section>
+
+      <section aria-labelledby="ft-nodes">
+        <h2 id="ft-nodes">节点名录</h2>
+        <ul>
+          <li><a href="/nodes/">全部二十家名录</a></li>
+          {topNine.map((b) => (
+            <li><a href={`/nodes/${b.slug}/`}>#{b.rank} {b.name}</a></li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="ft-compare">
+        <h2 id="ft-compare">对比与测算</h2>
+        <ul>
+          <li><a href="/compare/">全部套餐对比</a></li>
+          <li><a href="/compare/?cycle=monthly">月付参考方案</a></li>
+          <li><a href="/compare/?cycle=annual">按月重置年付方案</a></li>
+          <li><a href="/compare/?cycle=onetime">一次性不限时流量包</a></li>
+          <li><a href="/compare/#calculator">单 GB 成本测算器</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ft-reading">
+        <h2 id="ft-reading">阅读与文稿</h2>
+        <ul>
+          <li><a href="/articles/">文稿总目</a></li>
+          <li><a href="/articles/#cat-lines">线路与协议说明</a></li>
+          <li><a href="/articles/#cat-clients">客户端使用指引</a></li>
+          <li><a href="/articles/#cat-plans">资费与周期解析</a></li>
+          <li><a href="/search/">站内查找</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ft-qa">
+        <h2 id="ft-qa">疑问与标准</h2>
+        <ul>
+          <li><a href="/qa/">疑问汇编</a></li>
+          <li><a href="/qa/#faq-site">站点口径问答</a></li>
+          <li><a href="/standards/">评测口径说明</a></li>
+          <li><a href="/disclosure/">商业推广披露</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ft-contact">
+        <h2 id="ft-contact">合规与联系</h2>
+        <ul>
+          <li><a href="/about/">关于本站</a></li>
+          <li><a href="/privacy/">隐私政策</a></li>
+          <li><a href="/disclaimer/">免责声明</a></li>
+          <li><a href="/contact/">联系与勘误</a></li>
+          <li>
+            <a href={SITE.telegramUrl} target="_blank" rel="noopener noreferrer">
+              TG 联系：{SITE.telegramHandle}
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="dh-colophon-wide" aria-labelledby="ft-statement">
+        <h2 id="ft-statement">声明与边界</h2>
+        <p>名录顺序采用固定展示规则与一次持久化随机区间，不代表晚高峰独立测速名次。</p>
+        <p>部分出站入口含推广邀请参数，通过链接注册可能为本站带来佣金。实际价格与条款以服务商结算页为准。</p>
+      </section>
+    </div>
+
+    <div class="dh-colophon-bottom">
+      <span>© {SITE.name}</span>
+      <span>独立信息导航 · 非任何服务商官网</span>
+    </div>
+  </div>
+</footer>

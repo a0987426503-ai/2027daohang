@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F4F1EC"/>
+  <rect x="44" y="44" width="1112" height="542" fill="#FCFAF7" stroke="#DDD5CC" stroke-width="2"/>
+  <line x1="44" y1="120" x2="1156" y2="120" stroke="#DDD5CC" stroke-width="1"/>
+  <circle cx="120" cy="82" r="22" fill="#6B2D4C"/>
+  <polygon points="120,66 127,82 120,98 113,82" fill="#FCFAF7"/>
+  <text x="160" y="91" font-family="serif" font-size="28" fill="#231B21">2027 节点导航站</text>
+  <text x="108" y="290" font-family="serif" font-size="68" font-weight="700" fill="#231B21">独立节点名录与选购参考</text>
+  <text x="108" y="362" font-family="sans-serif" font-size="30" fill="#61555E">二十家品牌统一对比 · 费率测算 · 常见疑问汇编</text>
+  <line x1="108" y1="430" x2="420" y2="430" stroke="#6B2D4C" stroke-width="3"/>
+  <text x="108" y="492" font-family="monospace" font-size="26" fill="#6B2D4C">https://2027daohang.homes</text>
+</svg>

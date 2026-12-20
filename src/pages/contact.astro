@@ -1,0 +1,22 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import { SITE } from '../lib/site';
+---
+
+<AtlasLayout
+  title="联系与勘误 | 2027 节点导航站"
+  description="通过指定 Telegram 联系方式提交资料勘误、套餐变动提醒或合作咨询。"
+  canonicalPath="/contact/"
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>联系与勘误</span>
+  </nav>
+  <div class="dh-page-head">
+    <h1>联系与勘误</h1>
+    <p>如发现品牌套餐、优惠码或链接信息需要更新，欢迎通过以下渠道留言反馈。</p>
+  </div>
+  <div class="dh-panel dh-prose">
+    <p><strong>指定 Telegram 联系方式：</strong><a href={SITE.telegramUrl} target="_blank" rel="noopener noreferrer">{SITE.telegramHandle}</a>（<code>{SITE.telegramUrl}</code>）</p>
+    <p>说明：该账号用于信息勘误与合作联系，并非任何被收录品牌的官方客服或退款受理渠道，亦不承诺全天候即时回复。涉及账号与账单问题请直接联系对应服务商官网。</p>
+  </div>
+</AtlasLayout>

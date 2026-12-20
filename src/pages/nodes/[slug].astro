@@ -1,0 +1,160 @@
+---
+import AtlasLayout from '../../layouts/AtlasLayout.astro';
+import FaqAccordion from '../../components/FaqAccordion.astro';
+import { SITE, brands, getBrandFaqs, buildFaqJsonLd } from '../../lib/site';
+import { computePricePerGb, getCycleLabel } from '../../data/schema';
+
+export function getStaticPaths() {
+  return brands.map((brand) => ({
+    params: { slug: brand.slug },
+    props: { brand }
+  }));
+}
+
+const { brand } = Astro.props;
+const faqs = getBrandFaqs(brand.slug);
+const faqSchema = buildFaqJsonLd(faqs);
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: '首页', item: `${SITE.url}/` },
+    { '@type': 'ListItem', position: 2, name: '节点名录', item: `${SITE.url}/nodes/` },
+    { '@type': 'ListItem', position: 3, name: brand.name, item: `${SITE.url}/nodes/${brand.slug}/` }
+  ]
+};
+
+const minTier = [...brand.tiers].sort((a, b) => a.priceCny - b.priceCny)[0];
+---
+
+<AtlasLayout
+  title={`${brand.name}档案与参考套餐（第 ${brand.rank} 名） | 2027 节点导航站`}
+  description={`整理${brand.name} ${brand.tiers.length} 档归档参考套餐（¥${minTier.priceCny} 起）、协议说明、公开优惠码与十条常见问答。`}
+  canonicalPath={`/nodes/${brand.slug}/`}
+  jsonLd={[breadcrumbSchema, faqSchema]}
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span>
+    <a href="/nodes/">节点名录</a><span>/</span>
+    <span>{brand.name}</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <p class="dh-eyebrow" style="margin-bottom:0.55rem;">名录第 {brand.rank} 名 · {brand.lineType}</p>
+    <h1>{brand.name}</h1>
+    <p>{brand.summary}</p>
+  </div>
+
+  <div class="dh-disclosure-bar">
+    含推广链接，通过下方“访问注册页面”完成注册可能为本站带来佣金。展示顺序依据本站统一持久化规则，<strong>不代表独立晚高峰测速名次</strong>；套餐价格源自 2026-12 归档参考口径，请以官方结账页实时显示为准。
+  </div>
+
+  <section class="dh-section" aria-labelledby="sec-meta">
+    <div class="dh-section-head">
+      <h2 id="sec-meta">基础资料与直达入口</h2>
+      <span class="dh-section-note">资料核对：{brand.lastUpdated}</span>
+    </div>
+    <dl class="dh-kv">
+      <div class="dh-kv-item">
+        <dt>协议支持</dt>
+        <dd>{brand.protocols.join(' / ')}</dd>
+      </div>
+      <div class="dh-kv-item">
+        <dt>线路属性（公开口径）</dt>
+        <dd>{brand.lineType}</dd>
+      </div>
+      <div class="dh-kv-item">
+        <dt>独立无参官网</dt>
+        <dd class="dh-url">
+          {brand.officialUrl ? (
+            <a href={brand.officialUrl} target="_blank" rel="noopener noreferrer">{brand.officialUrl}</a>
+          ) : (
+            <span style="color:var(--dh-ink-muted);font-weight:400;">未公开独立无参主域</span>
+          )}
+        </dd>
+      </div>
+      <div class="dh-kv-item">
+        <dt>公开优惠码</dt>
+        <dd>
+          {brand.promoCode ? (
+            <button type="button" class="dh-promo-copy" data-copy={brand.promoCode}>
+              <span>{brand.promoCode}</span>
+              <span style="font-family:var(--dh-font-sans);font-size:0.78rem;color:var(--dh-plum);" data-copy-state>点击复制</span>
+            </button>
+          ) : (
+            <span style="color:var(--dh-ink-muted);font-weight:400;">暂无公开优惠码</span>
+          )}
+        </dd>
+      </div>
+      <div class="dh-kv-item">
+        <dt>独立晚高峰实测</dt>
+        <dd style="color:var(--dh-ink-muted);font-weight:400;">未检测</dd>
+      </div>
+      <div class="dh-kv-item">
+        <dt>推广直达（保留原始邀请参数）</dt>
+        <dd class="dh-url">
+          <a class="dh-btn" style="min-height:40px;padding:0.4rem 0.95rem;" href={brand.affiliateUrl} target="_blank" rel="nofollow sponsored noopener noreferrer">
+            访问注册页面
+          </a>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-tiers">
+    <div class="dh-section-head">
+      <h2 id="sec-tiers">归档参考套餐（共 {brand.tiers.length} 档）</h2>
+      <a href="/compare/">跨品牌横向对比 →</a>
+    </div>
+    <div class="dh-ledger-wrap">
+      <table class="dh-ledger">
+        <thead>
+          <tr>
+            <th>套餐名称</th>
+            <th>周期类型</th>
+            <th>参考价格</th>
+            <th>流量配额</th>
+            <th>折算单 GB</th>
+            <th>重置与规则说明</th>
+          </tr>
+        </thead>
+        <tbody>
+          {brand.tiers.map((t) => (
+            <tr>
+              <td><strong>{t.name}</strong></td>
+              <td>{getCycleLabel(t.cycle)}</td>
+              <td class="dh-mono">¥{t.priceCny}</td>
+              <td class="dh-mono">{t.trafficGb} GB{t.cycle === 'annual' ? '/月' : ''}</td>
+              <td class="dh-mono">¥{computePricePerGb(t).toFixed(3)}/GB</td>
+              <td>{t.resetRule}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="dh-section dh-grid-2" aria-label="适用人群与注意事项">
+    <div class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.18rem;margin-top:0;">较适合纳入比较的情形</h2>
+      <ul style="margin:0;padding-left:1.2rem;color:var(--dh-ink-muted);">
+        {brand.bestFor.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+    <div class="dh-panel">
+      <h2 style="font-family:var(--dh-font-serif);font-size:1.18rem;margin-top:0;">下单前提醒与边界</h2>
+      <p style="margin:0;color:var(--dh-ink-muted);">{brand.caveats}</p>
+    </div>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-brand-faq">
+    <div class="dh-section-head">
+      <h2 id="sec-brand-faq">{brand.name}常见问答（{faqs.length} 条）</h2>
+      <a href="/qa/">前往疑问汇编 →</a>
+    </div>
+    <FaqAccordion items={faqs} idPrefix={brand.slug} />
+  </section>
+
+  <script is:inline src="/js/promo-copy.js" defer></script>
+</AtlasLayout>

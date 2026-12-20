@@ -1,0 +1,22 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import { SITE } from '../lib/site';
+---
+
+<AtlasLayout
+  title="关于本站 | 2027 节点导航站"
+  description="了解 2027 节点导航站的定位、独立性原则与日常维护方式。"
+  canonicalPath="/about/"
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>关于本站</span>
+  </nav>
+  <div class="dh-page-head">
+    <h1>关于本站</h1>
+    <p>{SITE.name}（{SITE.url}）是面向中文读者的独立节点名录与套餐比较平台。</p>
+  </div>
+  <div class="dh-panel dh-prose">
+    <p>本站不直接运营任何跨境网络节点，也不代表任何被收录品牌销售套餐或处理售后。我们专注以统一字段整理公开参考资料，提供可核验的费率换算工具、协议与计费常识以及常见问题解答。</p>
+    <p>在内容组织上，本站保持独立定位，不复制其他站点的页面结构或正文表述；所有暂未获得公开依据或尚未独立测试的数据，均以中性方式如实说明。</p>
+  </div>
+</AtlasLayout>

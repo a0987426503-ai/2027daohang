@@ -1,0 +1,24 @@
+---
+import type { FaqItem } from '../data/schema';
+
+interface Props {
+  items: Array<FaqItem & { sourceGroup?: string }>;
+  idPrefix?: string;
+}
+
+const { items, idPrefix = 'faq' } = Astro.props;
+---
+
+<div class="dh-faq-list" data-faq-count={items.length}>
+  {items.map((item) => (
+    <details class="dh-faq-item" id={`${idPrefix}-${item.id}`} data-category={item.category} data-group={item.sourceGroup ?? item.category}>
+      <summary>
+        <span>
+          <span class="dh-faq-cat">{item.sourceGroup ? item.sourceGroup : item.category}</span>
+          {item.question}
+        </span>
+      </summary>
+      <p class="dh-answer">{item.answer}</p>
+    </details>
+  ))}
+</div>

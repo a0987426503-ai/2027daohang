@@ -1,0 +1,94 @@
+---
+import AtlasLayout from '../../layouts/AtlasLayout.astro';
+import { SITE, brands, totalReferenceTiers } from '../../lib/site';
+import { getLowestMonthlyEquivalent } from '../../data/schema';
+
+const ruleLabel = (rule: string) => {
+  if (rule.startsWith('fixed_rank_')) return '固定展示顺位';
+  return '区间锁定顺位';
+};
+
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '2027 节点导航站 — 二十家核心品牌名录',
+  itemListElement: brands.map((b) => ({
+    '@type': 'ListItem',
+    position: b.rank,
+    name: b.name,
+    url: `${SITE.url}/nodes/${b.slug}/`
+  }))
+};
+---
+
+<AtlasLayout
+  title="节点名录 — 二十家现役服务品牌统一档案 | 2027 节点导航站"
+  description="完整收录二十家现役服务品牌的归档参考资料、协议支持、优惠码、官网区分与统一比较入口。"
+  canonicalPath="/nodes/"
+  jsonLd={listSchema}
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>节点名录</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>节点名录</h1>
+    <p>集中整理 {brands.length} 家现役服务品牌（共 {totalReferenceTiers} 档归档参考套餐），采用统一卡片结构展示基础参数，便于横向比对。</p>
+  </div>
+
+  <div class="dh-disclosure-bar">
+    <strong>顺序与推广披露：</strong>名录采用本站统一持久化顺序（第 1–3 名及第 7–9 名为固定顺位，第 4–6 名及第 10–20 名在各自区间一次随机后锁定），<strong>并非客观测速排名</strong>。以下价格源自 2026-12 归档参考口径，实际以结算页为准；“前往注册”含推广链接，通过链接注册可能为本站带来佣金。
+  </div>
+
+  <div class="dh-filter-bar" aria-label="筛选名录">
+    <label for="node-filter-q" class="dh-sr-only">筛选品牌名称或协议</label>
+    <input id="node-filter-q" class="dh-input" type="search" placeholder="搜索品牌、协议或优惠码" />
+    <div class="dh-filter-selects">
+      <label for="node-filter-proto" class="dh-sr-only">按协议筛选</label>
+      <select id="node-filter-proto" class="dh-select">
+        <option value="">全部协议</option>
+        <option value="VLESS">VLESS</option>
+        <option value="Trojan">Trojan</option>
+      </select>
+      <label for="node-filter-cycle" class="dh-sr-only">按周期筛选</label>
+      <select id="node-filter-cycle" class="dh-select">
+        <option value="">全部周期</option>
+        <option value="monthly">含月付档位</option>
+        <option value="annual">含年付档位</option>
+        <option value="onetime">含一次性不限时包</option>
+      </select>
+    </div>
+    <span id="node-filter-count" class="dh-mono" style="font-size:0.88rem;color:var(--dh-ink-muted);">显示 {brands.length} 家</span>
+  </div>
+
+  <div class="dh-grid-nodes" id="node-grid">
+    {brands.map((b) => {
+      const eq = getLowestMonthlyEquivalent(b);
+      const cycles = [...new Set(b.tiers.map((t) => t.cycle))].join(',');
+      return (
+        <article
+          class="dh-folio"
+          data-brand-card
+          data-text={`${b.name} ${b.lineType} ${b.protocols.join(' ')} ${b.promoCode ?? ''}`.toLowerCase()}
+          data-proto={b.protocols.join(',')}
+          data-cycles={cycles}
+        >
+          <div class="dh-folio-top">
+            <h3><a href={`/nodes/${b.slug}/`} style="text-decoration:none;color:inherit;">{b.name}</a></h3>
+            <span class="dh-rank-num">#{b.rank}</span>
+          </div>
+          <p class="dh-folio-meta">{b.lineType} · {b.protocols.join(' / ')} · {ruleLabel(b.rankRule)}</p>
+          <p class="dh-folio-price">{eq.label} 起<span style="font-weight:400;font-size:0.84rem;color:var(--dh-ink-muted);">（{b.tiers.length} 档）</span></p>
+          <p class="dh-folio-meta">{b.promoCode ? `公开优惠码：${b.promoCode}` : '暂无公开优惠码'}</p>
+          <p class="dh-folio-meta" style="font-size:0.86rem;">{b.summary}</p>
+          <div class="dh-folio-foot">
+            <a class="dh-chip-link" href={`/nodes/${b.slug}/`}>查看档案</a>
+            <a class="dh-chip-link dh-chip-primary" href={b.affiliateUrl} target="_blank" rel="nofollow sponsored noopener noreferrer">前往注册</a>
+          </div>
+        </article>
+      );
+    })}
+  </div>
+
+  <script is:inline src="/js/nodes-filter.js" defer></script>
+</AtlasLayout>

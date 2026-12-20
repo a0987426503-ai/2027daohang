@@ -1,0 +1,49 @@
+---
+import { PRIMARY_NAV, SITE } from '../lib/site';
+
+interface Props {
+  currentPath: string;
+}
+
+const { currentPath } = Astro.props;
+const isActive = (href: string) =>
+  href === '/' ? currentPath === '/' : currentPath.startsWith(href);
+---
+
+<header class="dh-header">
+  <div class="dh-shell dh-header-inner">
+    <a class="dh-brand" href="/">
+      <img src="/images/logo-mark.svg" alt="" width="30" height="30" />
+      <span>{SITE.name}</span>
+    </a>
+
+    <nav class="dh-nav-desktop" aria-label="主导航">
+      {PRIMARY_NAV.map((item) => (
+        <a
+          class="dh-nav-link"
+          href={item.href}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a class="dh-nav-search" href="/search/" aria-current={isActive('/search/') ? 'page' : undefined}>
+        站内查找
+      </a>
+    </nav>
+
+    <details class="dh-mnav">
+      <summary aria-label="展开或收起菜单">菜单</summary>
+      <nav class="dh-mnav-panel" aria-label="移动端主导航">
+        {PRIMARY_NAV.map((item) => (
+          <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+            {item.label}
+          </a>
+        ))}
+        <a href="/search/" aria-current={isActive('/search/') ? 'page' : undefined}>
+          站内查找
+        </a>
+      </nav>
+    </details>
+  </div>
+</header>

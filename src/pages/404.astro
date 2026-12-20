@@ -1,0 +1,22 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+---
+
+<AtlasLayout
+  title="页面未找到 (404) | 2027 节点导航站"
+  description="您访问的页面不存在或已迁移，可返回首页、节点名录、文稿总目或疑问汇编。"
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <div class="dh-page-head" style="text-align:center;padding:3rem 1.5rem;">
+    <p class="dh-eyebrow">404</p>
+    <h1>未找到请求的页面</h1>
+    <p style="margin-bottom:1.4rem;">地址可能已调整或存在输入偏差，您可以从以下核心入口继续浏览。</p>
+    <div class="dh-actions">
+      <a class="dh-btn" href="/">返回首页</a>
+      <a class="dh-btn dh-btn-ghost" href="/nodes/">节点名录</a>
+      <a class="dh-btn dh-btn-ghost" href="/articles/">文稿总目</a>
+      <a class="dh-btn dh-btn-ghost" href="/qa/">疑问汇编</a>
+    </div>
+  </div>
+</AtlasLayout>

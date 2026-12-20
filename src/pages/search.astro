@@ -1,0 +1,31 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+---
+
+<AtlasLayout
+  title="站内查找 — 全站检索品牌、套餐与问答 | 2027 节点导航站"
+  description="使用本地静态全文检索快速查找 2027 节点导航站收录的品牌档案、参考套餐、优惠码与常见问答。"
+  canonicalPath="/search/"
+  noindex={true}
+>
+  <nav class="dh-breadcrumb" aria-label="面包屑导航">
+    <a href="/">首页</a><span>/</span><span>站内查找</span>
+  </nav>
+
+  <div class="dh-page-head">
+    <h1>站内查找</h1>
+    <p>基于本地静态索引即时搜索全站品牌档案、参考套餐与常见问答，所有检索均在您的浏览器内完成。</p>
+  </div>
+
+  <div class="dh-panel" style="min-height:280px;">
+    <form class="dh-filter-bar" id="pf-form" role="search" style="margin-bottom:1rem;">
+      <label for="pf-input" class="dh-sr-only">输入检索关键词</label>
+      <input id="pf-input" class="dh-input" type="search" placeholder="输入关键词，例如 环球梯、HQ66、VLESS、年付…" />
+      <button class="dh-btn" type="submit">搜索</button>
+    </form>
+    <p id="pf-status" class="dh-folio-meta" style="margin-bottom:0.85rem;">请输入关键词开始检索。</p>
+    <div id="pf-results" style="display:grid;gap:0.75rem;"></div>
+  </div>
+
+  <script is:inline src="/js/search-pagefind.js" defer></script>
+</AtlasLayout>

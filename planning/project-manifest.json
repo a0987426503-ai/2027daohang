@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "2027daohang-homes",
+  "projectName": "2027 节点导航站",
+  "canonicalDomain": "https://2027daohang.homes",
+  "projectDir": "D:\\公司赞助\\2027daohang.homes",
+  "createdAt": "2026-12-20T22:20:00+08:00",
+  "stage": "TASK_02_FOUNDATION",
+  "directiveSource": {
+    "referenceName": "最高指令_20261220_10percent_full.txt",
+    "inlineRevisionDate": "2026-12-20",
+    "diskFilePresent": false,
+    "note": "工作区及上级根目录无独立母版磁盘文件，本清单依据对话内联完整母版及用户 C1-C9 最终裁决建立。"
+  },
+  "stack": {
+    "framework": "astro@7.5.2",
+    "search": "pagefind@1.6.0",
+    "sitemap": "@astrojs/sitemap@3.7.8",
+    "validation": "zod@4.6.7",
+    "runtime": "Node v24.21.0 / npm.cmd 11.19.0",
+    "output": "static (Cloudflare Pages compatible)"
+  },
+  "enabledPolicies": {
+    "brandRestraintAndUniformRankingUI": true,
+    "headerMinimalAndNoStatStrip": true,
+    "independentNavWithMandatoryArticleAndFaqEntrances": true,
+    "crossSiteContentMaxPct": 10,
+    "crossSiteTemplateVisualMaxPct": 10,
+    "zeroToleranceDirectCopy": true,
+    "directAffiliateLinksNoGoGateway": true,
+    "noHuanqiutiStandaloneTopicNav": true,
+    "ban15CnyPlan": true,
+    "neutralLabelForUndisclosedData": true,
+    "telegramHandle": "@swbl1100",
+    "telegramUrl": "https://t.me/swbl1100",
+    "bannedOldTelegram": "@ace668811",
+    "hideRssAndSitemapInFrontend": true,
+    "banInternalProductionMarkersInFrontend": true,
+    "bannedFrontendTerms": ["试生产", "首轮10篇", "首轮 10 篇", "第1批", "第2批", "第3批", "第4批", "批次编号", "技术分片", "分片编号", "内部 QA", "QA状态", "待生产", "待验收", "未生产", "待发布", "SSOT"],
+    "userOwnsModelSelection": true,
+    "userOwnsGitDeployDnsSslSearchConsole": true,
+    "historicalReadOnlyCount": 44
+  },
+  "updatedAffiliateOverrides20261220": {
+    "jilianyun": "https://vipmjj01.jlyvipaff.com/#/?code=jwCMOvQO",
+    "guangnianti": "https://gnt001.gntvipaff.cc/#/?code=bB9oEFva"
+  },
+  "contentTargets": {
+    "coreBrands": 20,
+    "archivedReferenceTiers": 78,
+    "huanqiutiTiers": 10,
+    "plannedArticlesTotal": 200,
+    "batchSchedule": [20, 20, 100, 60],
+    "shardSize": 10,
+    "totalShards": 20,
+    "trialArticlesCount": 10,
+    "trialCountedInsideBatch1": true,
+    "coreFaqTargetBrandPlusArticle": 2200,
+    "brandFaqTarget": 200,
+    "articleFaqTarget": 2000,
+    "minFaqAnswerChineseChars": 50
+  },
+  "statusLayers": {
+    "PLANNING_COMPLETE": "IN_PROGRESS",
+    "SOURCE_IMPLEMENTED": "IN_PROGRESS",
+    "SITE_ACCEPTANCE_PASS": "NOT_RUN",
+    "PRODUCTION_DEPLOYED": "NOT_DEPLOYED"
+  },
+  "forbiddenActions": [
+    "git init / commit / push",
+    "Cloudflare Pages deploy",
+    "DNS / SSL/TLS changes",
+    "Google Search Console / Bing submissions",
+    "Modify any of the 44 historical directories",
+    "Copy historical blog templates, articles, FAQs, or assets",
+    "Use /go/ affiliate redirect gateways",
+    "Create Huanqiuti standalone topic/special nav",
+    "Expose RSS or Sitemap links in visible UI",
+    "Include @ace668811 or Huanqiuti 15 CNY cancelled plan",
+    "Switch or downgrade AI model autonomously"
+  ],
+  "workflows": {
+    "A_SiteDNA": {
+      "owner": "main-agent (sequential single-session)",
+      "outputs": ["src/styles/atlas.css", "public/images/*.svg", "planning/visual-differentiation-brief.md"]
+    },
+    "B_SSOT": {
+      "owner": "main-agent (sequential single-session)",
+      "outputs": ["src/data/*.json", "src/data/schema.ts", "planning/ssot-data-plan.md"]
+    },
+    "C_IA_Pages": {
+      "owner": "main-agent (sequential single-session)",
+      "outputs": ["src/layouts/AtlasLayout.astro", "src/components/*.astro", "src/pages/**/*.astro", "planning/information-architecture.md", "planning/articles-plan-200.json", "planning/trial-10-plan.md"]
+    },
+    "D_SEO_QA": {
+      "owner": "main-agent (sequential single-session)",
+      "outputs": ["public/_headers", "public/_redirects", "public/robots.txt", "src/pages/rss.xml.ts", "src/pages/llms.txt.ts", "src/pages/llms-full.txt.ts", "scripts/qa-verify.mjs", "scripts/check-template-diff.mjs", "scripts/run-all-qa.mjs"]
+    }
+  }
+}

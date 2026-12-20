@@ -1,0 +1,179 @@
+---
+import AtlasLayout from '../layouts/AtlasLayout.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import { SITE, brands, homeFaqs, totalReferenceTiers, publishedArticles, getAllUniqueFaqs, buildFaqJsonLd } from '../lib/site';
+import { getLowestMonthlyEquivalent } from '../data/schema';
+
+const previewBrands = brands.slice(0, 6);
+const uniqueFaqCount = getAllUniqueFaqs().length;
+
+const websiteSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: SITE.url,
+  description: SITE.description,
+  inLanguage: 'zh-CN',
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: `${SITE.url}/search/?q={search_term_string}`,
+    'query-input': 'required name=search_term_string'
+  }
+};
+
+const itemListSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: '2027 节点名录前六位速览',
+  itemListElement: previewBrands.map((b) => ({
+    '@type': 'ListItem',
+    position: b.rank,
+    name: b.name,
+    url: `${SITE.url}/nodes/${b.slug}/`
+  }))
+};
+
+const faqSchema = buildFaqJsonLd(homeFaqs);
+---
+
+<AtlasLayout
+  title="2027 节点导航站 — 独立节点名录、费率对比与常见疑问汇编"
+  description="按统一字段整理二十家现役服务品牌的归档参考套餐、计费周期折算、协议兼容性说明与常见疑问汇编，方便理性比价与选购参考。"
+  canonicalPath="/"
+  jsonLd={[websiteSchema, itemListSchema, faqSchema]}
+>
+  <section class="dh-masthead">
+    <p class="dh-eyebrow">独立信息导航 · 统一口径比较</p>
+    <h1 class="dh-h1">2027 节点导航站<br />独立节点名录与选购参考</h1>
+    <p class="dh-lead">
+      按统一字段整理二十家现役品牌的归档参考资料、计费折算与常见问答，先比较再决定。
+    </p>
+    <form class="dh-quickfind" action="/search/" method="get" role="search">
+      <label class="dh-sr-only" for="home-q">搜索品牌、套餐或问答</label>
+      <input id="home-q" class="dh-input" type="search" name="q" placeholder="搜索品牌、优惠码或协议" />
+      <button class="dh-btn" type="submit">站内查找</button>
+    </form>
+    <div class="dh-actions">
+      <a class="dh-btn" href="/nodes/">浏览节点名录</a>
+      <a class="dh-btn dh-btn-ghost" href="/articles/">进入文稿总目</a>
+    </div>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-wayfinding">
+    <div class="dh-section-head">
+      <h2 id="sec-wayfinding">站内核心入口</h2>
+      <p class="dh-section-note">四大功能分区各自独立，桌面与移动菜单均可直达</p>
+    </div>
+    <div class="dh-grid-4">
+      <a class="dh-waytile" href="/nodes/">
+        <strong>节点名录</strong>
+        <span>统一比较二十家现役品牌的基础档案、协议、优惠码与适用人群。</span>
+        <span class="dh-way-stat">{brands.length} 家品牌</span>
+      </a>
+      <a class="dh-waytile" href="/compare/">
+        <strong>费率对比</strong>
+        <span>按月付、年付、一次性不限时与全年总量池筛选参考档位并测算单 GB 成本。</span>
+        <span class="dh-way-stat">{totalReferenceTiers} 档参考套餐</span>
+      </a>
+      <a class="dh-waytile" href="/articles/">
+        <strong>文稿总目</strong>
+        <span>按线路与协议、客户端指引、资费选型与风险边界分类阅读专题内容。</span>
+        <span class="dh-way-stat">{publishedArticles.length > 0 ? `${publishedArticles.length} 篇专题文稿` : '4 大主题栏目'}</span>
+      </a>
+      <a class="dh-waytile" href="/qa/">
+        <strong>疑问汇编</strong>
+        <span>汇聚站点导读、口径说明与各品牌专属问答，支持关键词筛选与即时展开。</span>
+        <span class="dh-way-stat">{uniqueFaqCount} 条问答</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-preview">
+    <div class="dh-section-head">
+      <h2 id="sec-preview">名录前六位速览</h2>
+      <a href="/nodes/">查看全部 {brands.length} 家名录 →</a>
+    </div>
+    <div class="dh-disclosure-bar">
+      说明：以下按本站统一持久化展示顺序呈现，前三位与第七至九位保持固定顺位，其余区间一次随机后锁定，<strong>不代表晚高峰独立测速结果</strong>。全部卡片采用相同字段与样式；标注“前往注册”的入口含推广链接，通过链接注册可能为本站带来佣金。
+    </div>
+    <ol class="dh-grid-3" style="list-style:none;margin:0;padding:0;">
+      {previewBrands.map((b) => {
+        const eq = getLowestMonthlyEquivalent(b);
+        return (
+          <li class="dh-folio">
+            <div class="dh-folio-top">
+              <h3><a href={`/nodes/${b.slug}/`} style="text-decoration:none;color:inherit;">{b.name}</a></h3>
+              <span class="dh-rank-num">#{b.rank}</span>
+            </div>
+            <p class="dh-folio-meta">{b.lineType} · {b.protocols.join(' / ')}</p>
+            <p class="dh-folio-price">{eq.label} 起<span style="font-weight:400;font-size:0.84rem;color:var(--dh-ink-muted);">（共 {b.tiers.length} 档参考）</span></p>
+            <p class="dh-folio-meta">{b.promoCode ? `公开优惠码：${b.promoCode}` : '暂无公开优惠码'}</p>
+            <div class="dh-folio-foot">
+              <a class="dh-chip-link" href={`/nodes/${b.slug}/`}>查看档案</a>
+              <a class="dh-chip-link dh-chip-primary" href={b.affiliateUrl} target="_blank" rel="nofollow sponsored noopener noreferrer">前往注册</a>
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  </section>
+
+  <section class="dh-section" aria-labelledby="sec-framework">
+    <div class="dh-section-head">
+      <h2 id="sec-framework">选购前的三项核对</h2>
+      <a href="/standards/">了解评测口径 →</a>
+    </div>
+    <dl class="dh-grid-3" style="margin:0;">
+      <div class="dh-panel">
+        <dt style="font-family:var(--dh-font-serif);font-weight:700;font-size:1.06rem;margin-bottom:0.45rem;">先定周期，再看单价</dt>
+        <dd style="margin:0;color:var(--dh-ink-muted);font-size:0.94rem;">
+          月付适合短期验证网络匹配度，按月重置年付适合稳定消耗用户，一次性不限时包则适合低频备用。脱离使用频率只比较账面最低单价容易产生闲置浪费。
+        </dd>
+      </div>
+      <div class="dh-panel">
+        <dt style="font-family:var(--dh-font-serif);font-weight:700;font-size:1.06rem;margin-bottom:0.45rem;">核对协议与客户端</dt>
+        <dd style="margin:0;color:var(--dh-ink-muted);font-size:0.94rem;">
+          不同品牌在归档资料中标注的协议包含 VLESS 或 Trojan。订阅前请确认手头 Windows、macOS、iOS 或 Android 客户端版本支持对应协议及订阅格式。
+        </dd>
+      </div>
+      <div class="dh-panel">
+        <dt style="font-family:var(--dh-font-serif);font-weight:700;font-size:1.06rem;margin-bottom:0.45rem;">区分事实与宣传语</dt>
+        <dd style="margin:0;color:var(--dh-ink-muted);font-size:0.94rem;">
+          本站未对各服务商开展连续晚高峰实测，因此不提供虚构测速图、延迟排名或星级评分。建议以官方实时条款为准，并控制首次预付预算。
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  {publishedArticles.length > 0 && (
+    <section class="dh-section" aria-labelledby="sec-latest-articles">
+      <div class="dh-section-head">
+        <h2 id="sec-latest-articles">精选专题文稿</h2>
+        <a href="/articles/">浏览全部 {publishedArticles.length} 篇 →</a>
+      </div>
+      <div class="dh-grid-2">
+        {publishedArticles.slice(0, 4).map((a) => (
+          <div class="dh-folio">
+            <div class="dh-folio-top">
+              <h3><a href={`/articles/${a.slug}/`} style="text-decoration:none;color:inherit;">{a.title}</a></h3>
+              <span class="dh-faq-cat dh-nowrap">{a.category}</span>
+            </div>
+            <p class="dh-folio-meta">{a.summary}</p>
+            <div class="dh-folio-foot" style="align-items:center;justify-content:space-between;">
+              <time class="dh-folio-meta dh-mono" datetime={a.datePublished}>{a.datePublished}</time>
+              <a class="dh-chip-link" href={`/articles/${a.slug}/`}>阅读全文</a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="dh-section" aria-labelledby="sec-home-faq">
+    <div class="dh-section-head">
+      <h2 id="sec-home-faq">常见导读问答</h2>
+      <a href="/qa/">浏览全部 {uniqueFaqCount} 条问答 →</a>
+    </div>
+    <FaqAccordion items={homeFaqs} idPrefix="home" />
+  </section>
+</AtlasLayout>
